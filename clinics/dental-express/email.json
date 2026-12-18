@@ -1,0 +1,11 @@
+{
+  "clinic": "Dental Express",
+  "city": "Oklahoma City",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that your team answered all their questions and made sure nothing hurt, and another noted that everyone, even the doctor, is bilingual.",
+  "evidence": "Testimonials page https://www.dentalexpressok.com/testimonials: \"Dr Peck and Jess were very helpful answering all my questions and making sure nothing hurt.\" and \"I love how everyone is bilingual even the doctor.\"",
+  "siteNote": "Your office hours are only on the Contact page, so someone checking your home page on a phone has to go looking for when you're open.",
+  "siteEvidence": "At 390px phone width the home page (https://www.dentalexpressok.com/english-home) shows no hours; hours (Mon-Sat) appear only on https://www.dentalexpressok.com/contact-us.",
+  "toEmail": "office@dentalexpressok.com",
+  "toEmailEvidence": "https://www.dentalexpressok.com/english-home - \"Email: office@dentalexpressok.com\" in the Contact Us section"
+}

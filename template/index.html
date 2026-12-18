@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dental Homepage Template</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E1B3D;--brand:#2A55E5;--accent:#8FB0F7;--lilac:#B9A4F4;--green:#5FCB8B;--ink:#0E1B3D;--r:16px;--ui:'Plus Jakarta Sans',Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);font-family:Inter,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+.frame{max-width:1556px;margin:24px auto 0;padding:0 28px;display:flex;flex-direction:column;gap:10px}
+.teamband+.frame{margin-top:40px}
+.frame.s{margin:28px auto 0}
+.tile{background:#fff;border-radius:var(--r);position:relative;overflow:hidden}
+h1,h2,h3,.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.2px;line-height:.98}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.nav{display:grid;grid-template-columns:130px 1fr 150px;gap:9px;height:48px}
+@media(min-width:901px){.nav.lg{grid-template-columns:210px 1fr 150px}}
+.logo.im{justify-content:center;padding:0 12px}.logo.im img{max-width:100%;max-height:34px;width:auto;height:auto;display:block}
+.fl.im{background:#fff;border-radius:12px;padding:8px 14px}.fl.im img{height:34px;width:auto;display:block}
+.nav>*{border-radius:13px;display:flex;align-items:center;justify-content:center;font-family:var(--ui)}
+.logo{background:#fff;font-family:var(--ui);font-weight:800;font-size:17px;letter-spacing:-.5px;gap:6px}
+.links{background:#fff;gap:42px;font-size:13px;font-weight:600;letter-spacing:-.1px}
+.call{background:var(--accent);font-weight:700;font-size:13px;gap:8px}
+.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ph svg{position:absolute;inset:0;width:100%;height:100%}
+.hero{height:551px;background:#16295F;color:#fff;border-radius:var(--r)}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,16,40,.1) 0%,rgba(8,16,40,.1) 40%,rgba(8,16,40,.7) 100%)}
+.hero .txt{position:absolute;left:38px;bottom:34px;z-index:2;display:flex;align-items:flex-end;gap:16px}
+.hero h1{font-size:100px;line-height:.92}
+.hero .sub{font-size:12px;font-weight:600;max-width:140px;text-transform:uppercase;letter-spacing:.6px;padding-bottom:6px;line-height:1.35}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 24px;border-radius:12px;font-weight:600;font-size:14px}
+.btn.white{background:#fff;color:var(--ink)}
+.btn.navy{background:var(--navy);color:#fff}
+.hero .btn{position:absolute;right:26px;bottom:30px;z-index:2}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.svc .tile{height:290px;padding:20px;display:flex;flex-direction:column}
+.svc h3{font-size:32px;margin-bottom:12px}
+.svc p{font-size:12.5px;line-height:1.5;font-weight:500;max-width:92%}
+.svc .foot{margin-top:auto;display:flex;align-items:center;justify-content:flex-end;gap:12px;font-size:11.5px;font-weight:600}
+.arrow{width:36px;height:36px;border-radius:10px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+/* about: one tile, content left + image inset right */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:14px;padding:12px;min-height:430px}
+.about .l{padding:28px 24px 20px 28px;display:flex;flex-direction:column}
+.about h2{font-size:64px;text-wrap:balance}
+.about .stats{margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-top:24px;border-top:1px solid #E4E7F0}
+.stats b{display:block;font-family:Anton;font-weight:400;font-size:36px;line-height:1}
+.stats span{font-size:12px;font-weight:500;color:#4a5575}
+.about .r{position:relative;border-radius:12px;overflow:hidden;background:#16295F;min-height:406px}
+/* selector (maroon, as in inspiration) */
+.sel{background:#2B0F19;color:#fff;padding:36px;font-family:var(--ui)}
+.sel h2{font-size:48px;margin-bottom:6px}
+.sel .lead{font-size:14px;opacity:.75;margin-bottom:22px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.tab{text-align:left;padding:15px 20px;border:1px solid rgba(255,255,255,.22);border-radius:14px;transition:.2s;font-family:var(--ui)}
+.tab b{display:block;font-size:15px;font-weight:700;letter-spacing:-.2px}.tab span{font-size:11.5px;font-weight:600;opacity:.65}
+.tab.on{background:#fff;color:#2B0F19;border-color:#fff}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.vis{background:#381925;border-radius:18px;min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.vis svg{width:100%;max-width:316px;height:auto}
+.vis small{margin-top:12px;font-size:11.5px;opacity:.75}
+.card{background:#fff;color:#2B0F19;border-radius:18px;padding:22px 32px;display:flex;flex-direction:column;font-family:var(--ui)}
+.card h3{font-family:var(--ui);text-transform:none;font-weight:700;font-size:18px;letter-spacing:-.2px}
+.card .from{font-size:13px;margin-top:2px;color:#5b4650}
+.card .price{font-weight:800;font-size:46px;letter-spacing:-1.6px;color:#8B2D4B;line-height:1.05;margin:4px 0 12px}
+.card .price.np{font-size:26px;letter-spacing:-.5px;margin:10px 0 18px}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:9px;margin:0 0 16px;font-size:14px}
+.card li{display:flex;gap:10px;align-items:flex-start}
+.card li svg{flex:none;margin-top:2px}
+.card .btn{align-self:flex-start;margin-top:auto;background:#8B2D4B;color:#fff;font-family:var(--ui);border-radius:999px;padding:14px 26px}
+/* team: airy, no block */
+.teamband{background:#F3F5FB;margin-top:40px;padding:60px 0 64px;border-top:2px solid #000;border-bottom:2px solid #000}
+.tin{max-width:1500px;margin:0 auto;padding:0 28px}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:28px;gap:30px}
+.hd h2{font-size:54px}.hd p{max-width:320px;font-size:13px;color:#4a5575;line-height:1.5}
+.teamband .hd{margin-bottom:38px}
+.people{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:22px}
+.person{text-align:center}
+.disc{width:100%;max-width:190px;aspect-ratio:1;border-radius:50%;margin:0 auto 14px;position:relative;overflow:hidden;border:1px solid rgba(0,0,0,.85);background:repeating-conic-gradient(var(--brand) 0 6deg,color-mix(in srgb,var(--brand),white 32%) 6deg 12deg)}
+.person b{display:block;font-family:var(--ui);font-size:16px;font-weight:700;letter-spacing:-.2px}.person .role{font-size:12.5px;color:#4a5575;margin-top:2px;font-family:var(--ui);font-weight:500}
+.person .yrs{display:inline-block;margin-top:8px;font-family:var(--ui);font-size:11.5px;font-weight:600;background:#E6ECFF;color:var(--brand);border-radius:999px;padding:4px 12px}
+/* reviews */
+.rev{display:grid;grid-template-columns:340px 1fr;min-height:400px}
+.rev .l{background:var(--lilac);padding:32px;display:flex;flex-direction:column;justify-content:space-between}
+.rev .big{font-family:Anton;font-size:80px;line-height:1}
+.stars{display:flex;gap:3px}
+.rev .r{padding:36px 46px;display:flex;flex-direction:column}
+.tag{font-size:11.5px;font-weight:600;border:1px solid #D5DAE8;border-radius:999px;padding:6px 14px;align-self:flex-start}
+.quote{font-family:Inter;font-weight:500;font-size:34px;line-height:1.28;letter-spacing:-.9px;margin:28px 0 auto;max-width:860px}
+.quote em{font-family:'Instrument Serif',serif;font-style:italic;font-size:1.12em;letter-spacing:-.5px;font-weight:400}
+.who{display:flex;align-items:center;gap:12px;margin-top:26px}
+.av{width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.ctrl{display:flex;justify-content:flex-end;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid #E4E7F0}
+.arr{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--navy);display:flex;align-items:center;justify-content:center;transition:.25s}.arr:hover{background:var(--navy);color:#fff}
+#rq,.rev .who{transition:opacity .45s ease}.fo{opacity:0!important}
+.ctrl button{display:flex;gap:8px;align-items:center;padding:6px 2px}
+/* find us: centred one-line heading, three equal portrait cards below */
+.loc{display:flex;flex-direction:column;align-items:center;gap:26px;padding:34px 30px 36px}
+.lochead{text-align:center}
+.lochead h2{font-size:56px;line-height:1;white-space:nowrap}
+.locs{display:grid;grid-template-columns:repeat(var(--n),300px);gap:28px;justify-content:center}
+.lc{background:#F3F5FB;border-radius:14px;padding:8px;display:flex;flex-direction:column}
+.lc .im{height:270px;border-radius:10px;position:relative;overflow:hidden;background:#16295F}
+.lc h3{font-size:25px;margin:14px 6px 6px}.lc p{font-size:12px;line-height:1.5;margin:0 6px;color:#3b4766}
+.lc .btn{margin:14px 0 0;justify-content:center;width:100%;border-radius:10px;padding:12px;font-size:13px}
+.loc.one1{display:grid;grid-template-columns:1fr 1.6fr .85fr;gap:28px;align-items:stretch;padding:34px;min-height:480px}
+.one1 .l1{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.one1 .l1 h2{font-size:104px;line-height:.9}
+.one1 .l1 h3{font-size:32px;margin-bottom:8px}.one1 .l1 p{font-size:15px;line-height:1.5;color:#3b4766}
+.one1 .m1{background:#F3F5FB;border-radius:14px;padding:8px;display:flex}
+.one1 .m1 .im{flex:1;min-height:420px;border-radius:10px;position:relative;overflow:hidden;background:#16295F}
+.one1 .r1{background:#F3F5FB;border-radius:14px;padding:26px 26px 22px;display:flex;flex-direction:column}
+.one1 .r1 h4{font-family:var(--ui);font-size:14px;font-weight:700;margin-bottom:10px}
+.one1 .hr{display:flex;justify-content:space-between;font-size:14px;padding:9px 0;border-bottom:1px solid rgba(14,27,61,.12)}
+.one1 .hr span:first-child{font-weight:600}.one1 .hr span:last-child{color:#3b4766}
+.one1 .tel{font-family:var(--ui);font-weight:700;font-size:15px;margin-top:16px}
+.one1 .rc{display:flex;flex-direction:column;justify-content:center;gap:10px}.one1 .rc .m1{flex:none;aspect-ratio:1/1;align-self:stretch}.one1 .rc .m1 .im{min-height:0;height:100%}
+.one1 .rc .btn.mb{background:var(--brand);color:#fff;justify-content:center;width:100%;border-radius:10px;padding:13px;font-size:13px;gap:8px;margin-top:0}
+.one1 .l1 .btn{justify-content:center;width:100%;border-radius:10px;padding:13px;font-size:13px;margin-top:18px}
+/* footer (Otto-style layout, template colours) */
+.sitefoot{background:var(--navy);color:#fff;margin-top:44px;padding:44px 28px 18px}
+.sitefoot .in{max-width:1500px;margin:0 auto}
+.sitefoot h2{text-align:center;font-size:44px}
+.sitefoot .go{display:flex;justify-content:center;margin:16px 0 30px}
+.sitefoot .go .btn{background:var(--accent);color:var(--navy);border-radius:999px;padding:12px 28px;font-size:13px}
+.fgrid{display:grid;grid-template-columns:1fr 2.4fr;gap:30px;border-top:1px solid rgba(255,255,255,.14);padding-top:26px}
+.fl{font-family:var(--ui);font-weight:800;font-size:23px;letter-spacing:-.8px;display:flex;align-items:center;gap:8px;height:fit-content}
+.fl-s{font-family:var(--ui);font-weight:500;font-size:12.5px;opacity:.7;line-height:1.7;margin-top:12px;letter-spacing:0}
+.fr{display:grid;grid-template-columns:repeat(var(--c),1fr);gap:24px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.14)}
+.fr h4,.consult h4{font-family:var(--ui);font-size:14px;font-weight:700;margin-bottom:12px}
+.fr a{display:block;font-family:var(--ui);font-size:12.5px;opacity:.78;margin-bottom:8px}
+.consult{padding-top:16px}
+.consult h4{margin-bottom:10px}
+.pill{display:inline-block;border:1px solid rgba(255,255,255,.42);border-radius:999px;padding:7px 20px;font-family:var(--ui);font-size:12px;font-weight:600;margin-right:10px}
+.fb{display:flex;justify-content:space-between;margin-top:22px;padding-top:6px;font-size:11.5px;opacity:.65}
+.about,.sel,.rev,.loc{border:2px solid #000;box-shadow:0 14px 34px rgba(0,0,0,.38)}
+/* motion */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1) calc(var(--d,0)*1ms),transform .75s cubic-bezier(.2,.7,.2,1) calc(var(--d,0)*1ms)}
+.rv.in{opacity:1;transform:none}
+.hl{display:block;overflow:hidden;padding-top:.05em;margin-top:-.05em}
+.hl>span{display:block;transform:translateY(108%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d)*1ms)}
+.hero .sub,.hero .btn{opacity:0;animation:fadeup .8s cubic-bezier(.2,.8,.2,1) forwards}
+.hero .sub{animation-delay:950ms}.hero .btn{animation-delay:1150ms}
+@keyframes up{to{transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes slideL{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:none}}
+@keyframes slideR{from{opacity:0;transform:translateX(-34px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+.swap{animation:fadeup .55s cubic-bezier(.2,.8,.2,1) both}
+.vis.swap svg{animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+.qa-l{animation:slideL .6s cubic-bezier(.2,.8,.2,1) both}.qa-r{animation:slideR .6s cubic-bezier(.2,.8,.2,1) both}
+.stars.anim svg{opacity:0;animation:pop .45s cubic-bezier(.2,.9,.3,1.4) forwards;animation-delay:calc(var(--i)*110ms + 250ms)}
+html.static *,html.static *::before{animation:none!important;transition:none!important}
+html.static .rv,html.static .hl>span,html.static .hero .sub,html.static .hero .btn,html.static .stars.anim svg{opacity:1;transform:none}
+@media(max-width:900px){.locs{grid-template-columns:1fr!important}.lochead h2{white-space:normal}.svc,.tabs,.panel,.about,.rev,.fgrid,.fr,.locs,.people,.loc,.loc.one1{grid-template-columns:1fr}.hero h1{font-size:56px}.links{display:none}.nav{grid-template-columns:1fr 150px}.hd,.lochead{flex-direction:column;align-items:flex-start}.hero .txt{flex-direction:column;align-items:flex-start}.hero .btn{display:none}.quote{font-size:24px}}
+</style>
+</head>
+<body>
+<main id="app"></main>
+
+<script id="clinic-data" type="application/json">
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": { "name": "Brightline Dental", "logo": "Brightline", "city": "Manchester", "phone": "+44 161 555 0142", "email": "hello@brightline-demo.co.uk", "hours": "Mon–Fri 8:00–18:00 · Sat 9:00–14:00", "rating": 4.9, "reviewCount": 312 },
+  "nav": ["Home", "Doctors", "Services", "About us", "Reviews", "Book"],
+  "hero": { "lines": ["Trusted", "dental", "care team"], "sub": "Effortless online appointment scheduling", "cta": "Book appointment", "image": "img/hero.jpg", "pos": "60% 40%" },
+  "services": [
+    { "title": "General dentistry", "desc": "Check-ups, fillings and hygiene visits that keep your whole family’s smiles healthy.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "Whitening, veneers and smile makeovers designed around your face and your goals.", "color": "white" },
+    { "title": "Dental implants", "desc": "Fixed, natural-looking replacements for one tooth, a full jaw or a full mouth.", "color": "lilac" },
+    { "title": "Emergency care", "desc": "Same-day appointments for toothache, broken teeth and urgent dental problems.", "color": "green" }
+  ],
+  "about": { "title": "We have over 20 years of experience", "stats": [ {"v":"12k+","l":"Patients treated"}, {"v":"4.9","l":"Google rating"}, {"v":"20+","l":"Years open"} ], "image": "img/about.jpg" },
+  "selector": {
+    "title": "What would you like to improve?", "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      { "label": "Dental implants", "sub": "One tooth to full jaw", "vis": {"type":"arch","active":"upper","up":[0,3,5,8,10,13],"low":[]},
+        "title": "Upper jaw package", "pre": "Starting from", "price": "£6,485",
+        "bullets": ["6 implants in the upper jaw","Fixed temporary teeth within 24 hours","Final fixed teeth included","Free expert phone support"], "cta": "Ask about this option" },
+      { "label": "Teeth whitening", "sub": "In-clinic, one visit", "vis": {"type":"shade"},
+        "title": "Professional whitening", "pre": "From", "price": "£295",
+        "bullets": ["Up to 8 shades brighter","Single 60-minute visit","Custom take-home top-up trays"], "cta": "Ask about this option" },
+      { "label": "Clear aligners", "sub": "Invisible straightening", "vis": {"type":"arch","active":"both","up":[],"low":[],"tray":true},
+        "title": "Clear aligner treatment", "pre": "Usually between", "price": "£2,100–£3,600",
+        "bullets": ["Digital 3D smile preview","Aligners changed every 2 weeks","Retainers included"], "cta": "Ask about this option" },
+      { "label": "Check-up & hygiene", "sub": "Keep it healthy", "vis": {"type":"tooth"},
+        "title": "New patient check-up", "pre": "", "price": "", "np": "Free consultation",
+        "bullets": ["Full exam and digital X-rays","Scale and polish","Clear written treatment plan"], "cta": "Book a check-up" }
+    ]
+  },
+  "team": { "title": "Our dental experts", 
+    "members": [
+      {"name":"Dr. Amelia Hart","role":"Principal dentist","years":"18 years of experience","photo":"img/team1.jpg","pos":"52% 13%","zoom":[2.3,52,40]},
+      {"name":"Dr. Rohan Mehta","role":"Implant specialist","years":"14 years of experience","photo":"img/team2.jpg","pos":"58% 30%"},
+      {"name":"Dr. Sofia Lindqvist","role":"Orthodontist","years":"11 years of experience","photo":"img/team3.jpg","pos":"50% 16%","zoom":[1.5,55,33]},
+      {"name":"Daniel Okafor","role":"Dental hygienist","years":"9 years of experience","photo":"img/team4.jpg","pos":"50% 10%","zoom":[2.2,50,27]},
+      {"name":"Dr. Chloe Bennett","role":"Paediatric dentist","years":"7 years of experience","photo":"img/team5.jpg","pos":"50% 22%"}
+    ] },
+  "reviews": [
+    { "name": "Brenda K.", "rating": 5, "src": "Google review", "quote": "The best *dental experience* I’ve ever had. The team was so professional, they explained *everything* and made me feel completely comfortable." },
+    { "name": "Marcus T.", "rating": 5, "src": "Google review", "quote": "I was nervous about my implants, but from the first call to the *final fitting* everything was calm, clear and *pain-free*." },
+    { "name": "Priya S.", "rating": 5, "src": "Google review", "quote": "Booked an emergency slot in the morning and was *seen by lunchtime*. Kind, quick and *genuinely caring* staff." }
+  ],
+  "locations": [
+    { "city": "Manchester", "addr": "41 Deansgate, Manchester M3 2AY", "hours": "Mon–Fri 8:00–18:00", "image": "img/loc1.jpg" },
+    { "city": "Salford", "addr": "12 The Quays, Salford M50 3SQ", "hours": "Mon–Sat 9:00–17:00", "image": "img/loc2.jpg" },
+    { "city": "Stockport", "addr": "7 Merseyway, Stockport SK1 1PQ", "hours": "Tue–Sat 9:00–17:00", "image": "img/loc3.jpg" }
+  ],
+  "footer": { "heading": "Book appointment today", "button": "Get appointment now", "social": ["Facebook", "Instagram"], "consult": ["Online", "In-person"], "terms": true }
+}
+</script>
+
+<script>
+const D = JSON.parse(document.getElementById('clinic-data').textContent);
+const $ = (s,r=document)=>r.querySelector(s);
+const esc = s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const em = s=>esc(s).replace(/\*(.+?)\*/g,'<em>$1</em>');
+document.documentElement.style.setProperty('--navy',D.theme.navy);
+document.documentElement.style.setProperty('--accent',D.theme.accent);document.documentElement.style.setProperty('--brand',D.theme.brand||'#2A55E5');
+
+const ICON = {
+  arrow:'<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg>',
+  check:'<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#8B2D4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5l4 4 7-8"/></svg>',
+  star:'<svg width="18" height="18" viewBox="0 0 24 24"><path fill="#F5B301" d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>',
+  phone:'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>',
+  tooth:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 3c-2.5 0-4 2-4 4.5 0 2.5 1.2 3.5 1.6 6C5 16.5 5.5 21 7.5 21c1.7 0 1.6-4 3-4h3c1.400 0 1.300 4 3 4 2 0 2.500-4.500 2.900-7.500.4-2.500 1.600-3.500 1.600-6C21 5 19.500 3 17 3c-1.800 0-2.800 1-5 1S8.800 3 7 3z"/></svg>'
+};
+
+/* ---------- image slots: real photo if URL given, otherwise designed placeholder ---------- */
+function slot(url, kind, seed, pos, zoom){
+  if(url) return `<img class="photo" src="${esc(url)}" alt="" loading="eager" style="object-position:${esc(pos||(kind==='person'?'50% 15%':'50% 50%'))};${zoom?`transform-origin:${zoom[1]}% ${zoom[2]}%;transform:translate(${50-zoom[1]}%,${50-zoom[2]}%) scale(${zoom[0]})`:''}">`;
+  const g = [['#1E3FBF','#5B8BFF'],['#2B49D9','#7EA6FF'],['#5B3FD9','#B9A4F4'],['#0E8A7A','#5FCB8B']][seed%4];
+  if(kind==='person') return `<div class="ph"><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMax slice"><circle cx="50" cy="40" r="17" fill="#fff"/><path d="M14 100c0-23 15-35 36-35s36 12 36 35z" fill="#fff"/></svg></div>`;
+  return `<div class="ph" style="background:linear-gradient(135deg,${g[0]},${g[1]})"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><circle cx="330" cy="40" r="170" fill="#fff" opacity=".08"/><circle cx="40" cy="290" r="150" fill="#fff" opacity=".07"/><path d="M165 105c-18 0-30 14-30 32 0 18 9 24 12 42 3 17 6 42 18 42 10 0 9-26 18-26s8 26 18 26c12 0 15-25 18-42 3-18 12-24 12-42 0-18-12-32-30-32-13 0-15 7-18 7s-5-7-18-7z" fill="#fff" opacity=".22"/></svg></div>`;
+}
+const colorOf = c => ({accent:'var(--accent)',white:'#fff',lilac:'var(--lilac)',green:'var(--green)'}[c]||'#fff');
+const stars = (n,s=18)=>Array.from({length:5},(_,i)=>`<svg style="--i:${i}" width="${s}" height="${s}" viewBox="0 0 24 24"><path fill="${i<n?'#F5B301':'rgba(14,27,61,.18)'}" d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>`).join('');
+
+/* ---------- treatment visuals (3D-style) ---------- */
+const DEFS=`<defs>
+<linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#EEF2F8"/><stop offset="1" stop-color="#C9D4E6"/></linearGradient>
+<linearGradient id="tgy" x1="0" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#F0E1A6"/><stop offset=".55" stop-color="#DCC57A"/><stop offset="1" stop-color="#B99B4C"/></linearGradient>
+<linearGradient id="tg2" x1="0" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#EDF1F8"/><stop offset="1" stop-color="#BFCBE0"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#E7A3B8" stop-opacity=".55"/><stop offset="1" stop-color="#E7A3B8" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#CFEAFF" stop-opacity=".5"/><stop offset="1" stop-color="#8CC4FF" stop-opacity=".22"/></linearGradient>
+<filter id="sh" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".38"/></filter>
+<filter id="bl"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>`;
+const TOOTH='M60 40C60 15 100 10 120 24C140 10 180 15 180 40C180 80 166 100 161 150C158 176 140 176 136 150C131 122 109 122 104 150C100 176 82 176 79 150C74 100 60 80 60 40Z';
+function tooth3D(sc,tx,ty,fill='tg2'){
+  return `<g transform="translate(${tx} ${ty}) scale(${sc})"><path d="${TOOTH}" fill="url(#${fill})" filter="url(#sh)"/><path d="${TOOTH}" fill="none" stroke="#fff" stroke-opacity="${fill==='tgy'?.55:.9}" stroke-width="1.5"/>
+  <ellipse cx="82" cy="48" rx="9" ry="22" fill="#fff" opacity=".95" filter="url(#bl)" transform="rotate(12 82 48)"/>
+  <path d="M150 55C158 75 150 100 146 120" stroke="#B4C2DA" stroke-opacity=".55" stroke-width="6" stroke-linecap="round" fill="none" filter="url(#bl)"/></g>`;
+}
+const sparkle=(x,y,r,o=1)=>`<path transform="translate(${x} ${y}) scale(${r})" d="M0 -10L2.6 -2.6L10 0L2.6 2.6L0 10L-2.6 2.6L-10 0L-2.6 -2.6Z" fill="#fff" opacity="${o}"/>`;
+function archSVG(v){
+  const N=14, W=25, H=30, out=[];
+  const act=a=>v.active==='both'||(v.active==='upper'&&a==='up')||(v.active==='lower'&&a==='low');
+  const mk=(arch,cx,cy,rx,ry,from)=>{
+    for(let i=0;i<N;i++){
+      const t=(from+(i+.5)*180/N)*Math.PI/180,x=cx+rx*Math.cos(t),y=cy+ry*Math.sin(t),rot=(t*180/Math.PI)+90,on=act(arch),imp=(arch==='up'?v.up:v.low).includes(i),w=(i>3&&i<N-4)?W-3:W+2;
+      out.push(`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})"><rect x="${-w/2}" y="${-H/2}" width="${w}" height="${H}" rx="8" fill="${on?'url(#tg)':'rgba(255,255,255,.14)'}" ${on?'filter="url(#sh)"':'stroke="rgba(255,255,255,.28)"'}/>${on?`<rect x="${-w/2+4}" y="${-H/2+3}" width="${w*0.38}" height="${H*0.5}" rx="4" fill="#fff" opacity=".85"/>`:''}${imp?`<circle r="4.5" fill="#8B2D4B"/><circle r="4.5" fill="none" stroke="#fff" stroke-opacity=".7"/>`:''}</g>`);
+    }
+  };
+  const U=[200,185,128,118],L=[200,215,128,118];
+  mk('up',...U,180);mk('low',...L,0);
+  let tray='';
+  if(v.tray){
+    const arc=(c,rx,ry,top)=>`M${c[0]-rx} ${c[1]} A${rx} ${ry} 0 0 ${top?1:0} ${c[0]+rx} ${c[1]}`;
+    [[U,1],[L,0]].forEach(([c,top])=>{
+      tray+=`<path d="${arc(c,128,118,top)}" fill="none" stroke="url(#glass)" stroke-width="48" stroke-linecap="butt"/><path d="${arc(c,151,141,top)}" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="2" stroke-linecap="butt"/><path d="${arc(c,105,95,top)}" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.5" stroke-linecap="butt"/>`;
+    });
+    tray+=`<g font-family="Plus Jakarta Sans,Inter" font-size="11" font-weight="700" fill="#fff"><rect x="150" y="190" width="100" height="22" rx="11" fill="#8B2D4B"/><text x="200" y="205" text-anchor="middle">Clear aligner</text></g>`;
+  }
+  return `<svg viewBox="0 0 400 400" role="img" aria-label="Illustration of teeth">${DEFS}${out.join('')}${tray}</svg>`;
+}
+function shadeSVG(){
+  const c=['#CDB98A','#DCCDA3','#EADFC0','#F5EEDA','#FFFFFF'];
+  return `<svg viewBox="0 0 400 400" role="img" aria-label="Whitening before and after">${DEFS}
+  <ellipse cx="80" cy="262" rx="60" ry="9" fill="#000" opacity=".28" filter="url(#bl)"/>
+  <ellipse cx="320" cy="262" rx="60" ry="9" fill="#000" opacity=".28" filter="url(#bl)"/>
+  ${tooth3D(1.05,-46,78,'tgy')}
+  ${tooth3D(1.05,194,78,'tg2')}
+  <g fill="none" stroke="#E7A3B8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M172 170H228"/><path d="M212 154L229 170L212 186"/></g>
+  <text x="80" y="296" text-anchor="middle" font-family="Plus Jakarta Sans,Inter" font-size="12" font-weight="700" fill="#fff" opacity=".85">Before</text>
+  <text x="320" y="296" text-anchor="middle" font-family="Plus Jakarta Sans,Inter" font-size="12" font-weight="700" fill="#fff" opacity=".85">After</text>
+  <g transform="translate(75 322)">${c.map((f,i)=>`<rect x="${i*52}" width="42" height="22" rx="11" fill="${f}" ${i===4?'stroke="#E7A3B8" stroke-width="3"':''}/>`).join('')}</g></svg>`;
+}
+function toothSVG(){
+  return `<svg viewBox="0 0 400 400" role="img" aria-label="Check-up illustration">${DEFS}
+  <circle cx="200" cy="190" r="160" fill="url(#glow)"/>
+  <ellipse cx="200" cy="326" rx="76" ry="11" fill="#000" opacity=".28" filter="url(#bl)"/>
+  ${tooth3D(1.55,14,26)}
+  <g transform="translate(300 96)"><circle r="34" fill="#8B2D4B" filter="url(#sh)"/><circle r="34" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><path d="M-14 1l9 10 19-20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  ${sparkle(92,100,1.6)}${sparkle(322,250,1.1,.8)}</svg>`;
+}
+const visual=v=>v.type==='arch'?archSVG(v):v.type==='shade'?shadeSVG():toothSVG();
+
+/* ---------- render ---------- */
+const C=D.clinic;
+let A='',T='',B='';
+A+=`<div class="nav${C.logoImg&&C.logoKind!=='mark'?' lg':''}">${C.logoImg?`<div class="logo im"><img src="${esc(C.logoImg)}" alt="${esc(C.name)}"></div>`:`<div class="logo">${ICON.tooth}${esc(C.logo)}</div>`}<nav class="links tile" style="border-radius:13px">${D.nav.map(n=>`<a href="#">${esc(n)}</a>`).join('')}</nav><a class="call" href="#">Call now ${ICON.phone}</a></div>`;
+A+=`<section class="hero tile">${slot(D.hero.image,'scene',0,D.hero.pos)}<div class="shade"></div>
+<div class="txt"><h1>${D.hero.lines.map((l,i)=>`<span class="hl"><span style="--d:${150+i*150}">${esc(l)}</span></span>`).join('')}</h1><div class="sub">${esc(D.hero.sub)}</div></div>
+<a class="btn white" href="#">${esc(D.hero.cta)}</a></section>`;
+A+=`<section class="svc">${D.services.slice(0,4).map(s=>`<div class="tile" style="background:${colorOf(s.color)}"><h3>${esc(s.title).replace(' ','<br>')}</h3><p>${esc(s.desc)}</p><div class="foot"><span>${esc(s.title)}</span><span class="arrow">${ICON.arrow}</span></div></div>`).join('')}</section>`;
+if(D.about)A+=`<section class="tile about"><div class="l"><h2>${esc(D.about.title)}</h2><div class="stats">${D.about.stats.map(s=>`<div><b data-count>${esc(s.v)}</b><span>${esc(s.l)}</span></div>`).join('')}</div></div><div class="r">${slot(D.about.image,'scene',1)}</div></section>`;
+const S=D.selector;
+if(S)A+=`<section class="tile sel"><h2>${esc(S.title)}</h2><p class="lead">${esc(S.lead)}</p><div class="tabs" role="tablist">${S.tabs.map((t,i)=>`<button class="tab${i?'':' on'}" role="tab" data-i="${i}"><b>${esc(t.label)}</b><span>${esc(t.sub)}</span></button>`).join('')}</div><div class="panel" id="panel"></div></section>`;
+if(D.team&&D.team.members.length){
+  T=`<section class="teamband"><div class="tin"><div class="hd"><h2>${esc(D.team.title)}</h2></div><div class="people" style="--n:${D.team.members.length}">${D.team.members.map((m,i)=>`<div class="person"><div class="disc">${slot(m.photo,'person',i,m.pos,m.zoom)}</div><b>${esc(m.name)}</b><div class="role">${esc(m.role)}</div><span class="yrs">${esc(m.years)}</span></div>`).join('')}</div></div></section>`;
+}
+let R='',L='',F='';
+if(D.reviews&&D.reviews.length){
+  R=`<section class="tile rev"><div class="l"><div class="tag" style="background:rgba(255,255,255,.55);border-color:transparent">Reviews</div><div><div class="big">${C.rating}<span style="font-size:30px">/5</span></div><div class="stars" style="margin:8px 0 6px">${stars(5,20)}</div><div style="font-size:13px;font-weight:600">${C.reviewCount} verified Google reviews</div></div></div>
+  <div class="r"><div class="tag" id="rtag"></div><p class="quote" id="rq"></p><div class="who"><div class="av" id="rav"></div><div><b id="rn" style="display:block;font-size:15px"></b><div class="stars" id="rs" style="margin-top:3px"></div></div></div>
+  <div class="ctrl"><button class="arr" id="prev" aria-label="Previous review"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button class="arr" id="next" aria-label="Next review"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></div></section>`;
+}
+if(D.locations&&D.locations.length){
+  if(D.locations.length===1){const l=D.locations[0];
+    const rows=(l.hoursList&&l.hoursList.length)?l.hoursList.map(r=>`<div class="hr"><span>${esc(r[0])}</span><span>${esc(r[1])}</span></div>`).join(''):`<div class="hr"><span>${esc(l.hours)}</span></div>`;
+    const right=l.mapImage?`<div class="rc"><div class="m1"><div class="im">${slot(l.mapImage,'scene',3,l.mapPos||'50% 50%')}</div></div><a class="btn mb" href="${esc(l.mapUrl||'#')}">Open in Maps ${ICON.arrow}</a></div>`:`<div class="r1"><h4>Opening hours</h4>${rows}<div class="tel">${esc(C.phone)}</div></div>`;
+    L=`<section class="tile loc one1"><div class="l1"><h2>Visit<br>us</h2><div><h3>${esc(l.city)}</h3><p>${esc(l.addr)}</p><a class="btn navy" href="#">Book your slot</a></div></div><div class="m1"><div class="im">${slot(l.image,'scene',2,l.pos)}</div></div>${right}</section>`;
+  } else
+  L=`<section class="tile loc"><div class="lochead"><h2>${D.locations.length>1?'Find us now':'Visit us'}</h2></div><div class="locs${D.locations.length===1?' one':''}" style="--n:${D.locations.length}">${D.locations.map((l,i)=>`<div class="lc"><div class="im">${slot(l.image,'scene',i+2,l.pos)}</div><h3>${esc(l.city)}</h3><p>${esc(l.addr)}<br>${esc(l.hours)}</p><a class="btn navy" href="#">Book your slot</a></div>`).join('')}</div></section>`;
+}
+const FT=D.footer, cols=[];
+cols.push(['Menu',D.nav.filter(n=>n!=='Home'&&n!=='Book').slice(0,4)]);
+cols.push(['Solutions',D.services.slice(0,4).map(x=>x.title)]);
+if(FT.social&&FT.social.length) cols.push(['Follow us',FT.social]);
+F=`<footer class="sitefoot"><div class="in"><h2>${esc(FT.heading)}</h2><div class="go"><a class="btn" href="#">${esc(FT.button)}</a></div>
+<div class="fgrid"><div>${C.logoImg?`<div class="fl im"><img src="${esc(C.logoImg)}" alt="${esc(C.name)}"></div>`:`<div class="fl">${ICON.tooth}${esc(C.logo)}</div>`}<div class="fl-s">${esc(C.phone)}<br>${esc(C.email)}</div></div>
+<div><div class="fr" style="--c:${cols.length}">${cols.map(c=>`<div><h4>${c[0]}</h4>${c[1].map(x=>`<a href="#">${esc(x)}</a>`).join('')}</div>`).join('')}</div>
+${FT.consult&&FT.consult.length?`<div class="consult"><h4>Free consultation</h4>${FT.consult.map(x=>`<span class="pill">${esc(x)}</span>`).join('')}</div>`:''}</div></div>
+<div class="fb"><span>© ${esc(C.name)}. All rights reserved.</span>${FT.terms?'<span>Terms &amp; Conditions</span>':'<span></span>'}</div></div></footer>`;
+$('#app').innerHTML=`<div class="frame">${A}</div>${T}${R?`<div class="frame">${R}</div>`:''}${L?`<div class="frame s">${L}</div>`:''}${F}`;
+
+/* ---------- motion & behaviour ---------- */
+const STATIC=/[?&]static/.test(location.search)||matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(STATIC)document.documentElement.classList.add('static');
+const restart=(el,cls)=>{if(!el)return;el.classList.remove('qa-l','qa-r','swap');void el.offsetWidth;el.classList.add(cls)};
+function animateNums(el,dur=1000){
+  if(STATIC)return;const t=el.textContent,re=/\d[\d,]*(?:\.\d+)?/g,nums=[...t.matchAll(re)];if(!nums.length)return;
+  const t0=performance.now();
+  (function f(now){const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);let out='',last=0;
+    nums.forEach(m=>{const raw=m[0],val=parseFloat(raw.replace(/,/g,'')),dec=(raw.split('.')[1]||'').length;let str=(val*e).toFixed(dec);
+      if(raw.includes(','))str=Number(str).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec});
+      out+=t.slice(last,m.index)+str;last=m.index+raw.length});
+    el.textContent=out+t.slice(last);if(p<1)requestAnimationFrame(f);else el.textContent=t})(t0);
+}
+/* selector */
+let tabTouched=false,cur=0;
+function showTab(i,fromUser){
+  if(fromUser)tabTouched=true;cur=i;const t=S.tabs[i];
+  document.querySelectorAll('.tab').forEach((b,j)=>b.classList.toggle('on',i===j));
+  $('#panel').innerHTML=`<div class="vis swap">${visual(t.vis)}<small>Illustration only</small></div><div class="card swap">${'<h3>'+esc(t.title)+'</h3>'}${t.price?`<div class="from">${esc(t.pre)}</div><div class="price">${esc(t.price)}</div>`:`<div class="price np">${esc(t.np||'Price after consultation')}</div>`}<ul>${t.bullets.map(b=>`<li>${ICON.check}<span>${esc(b)}</span></li>`).join('')}</ul><a class="btn" href="#">${esc(t.cta)}</a></div>`;
+  const pr=$('.card .price');if(pr&&t.price)animateNums(pr,900);
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>showTab(+b.dataset.i,true)));
+if(S)showTab(0);
+/* reviews */
+let rTouched=false,rIdx=0;
+const RV=D.reviews||[];
+let rBusy=false;
+function showReview(dir,fromUser){
+  if(!RV.length||rBusy)return;if(fromUser)rTouched=true;
+  const els=[$('#rq'),$('.rev .who')];
+  const apply=()=>{rIdx=(rIdx+dir+RV.length)%RV.length;const x=RV[rIdx];
+    $('#rq').innerHTML=em(x.quote);$('#rn').textContent=x.name;$('#rs').innerHTML=stars(x.rating,16);
+    $('#rav').textContent=x.name.split(' ').map(w=>w[0]).join('').slice(0,2);$('#rtag').textContent=x.src};
+  if(STATIC||rIdx<0){apply();return}
+  rBusy=true;els.forEach(e=>e.classList.add('fo'));
+  setTimeout(()=>{apply();els.forEach(e=>e.classList.remove('fo'));const s2=$('#rs');s2.classList.remove('anim');void s2.offsetWidth;s2.classList.add('anim');setTimeout(()=>rBusy=false,450)},420);
+}
+if(RV.length){$('#prev').onclick=()=>showReview(-1,true);$('#next').onclick=()=>showReview(1,true);rIdx=-1;showReview(1);}
+/* scroll reveal + autoplay + counters */
+if(!STATIC){
+  const groups=['.svc .tile','.about','.sel','.teamband .hd','.person','.rev','.lochead','.lc','.one1 .l1','.one1 .m1','.one1 .r1','.one1 .rc','.sitefoot .in > *:not(.fb)'];
+  const targets=[];
+  groups.forEach(g=>document.querySelectorAll(g).forEach(el=>{
+    const sibs=Array.from(el.parentNode.children).filter(c=>c.matches(g));
+    el.style.setProperty('--d',Math.min(sibs.indexOf(el),5)*110);el.classList.add('rv');targets.push(el)}));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -6% 0px'});
+  targets.forEach(el=>io.observe(el));
+  const done=new Set(),cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!done.has(e.target)){done.add(e.target);setTimeout(()=>animateNums(e.target,1400),250)}}),{threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+  let tabTimer,revTimer;
+  if(S)new IntersectionObserver(es=>es.forEach(e=>{clearInterval(tabTimer);if(e.isIntersecting&&!tabTouched)tabTimer=setInterval(()=>{if(tabTouched)return clearInterval(tabTimer);showTab((cur+1)%S.tabs.length)},3400)}),{threshold:.4}).observe($('.sel'));
+  if(RV.length)new IntersectionObserver(es=>es.forEach(e=>{clearInterval(revTimer);if(e.isIntersecting&&!rTouched)revTimer=setInterval(()=>{if(rTouched)return clearInterval(revTimer);showReview(1)},5200)}),{threshold:.4}).observe($('.rev'));
+}
+</script>
+</body>
+</html>

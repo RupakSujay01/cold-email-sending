@@ -1,0 +1,6 @@
+# Keep the frozen template byte-identical on Windows (no CRLF conversion)
+template/** -text
+data/** text eol=lf
+*.png binary
+*.jpg binary
+*.webp binary

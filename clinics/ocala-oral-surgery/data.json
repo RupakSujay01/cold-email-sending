@@ -1,0 +1,122 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Ocala Oral Surgery",
+    "logo": "Ocala Oral Surgery",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Ocala",
+    "phone": "(352) 732-4427",
+    "email": "frontdesk@OcalaOralSurgery.com",
+    "hours": "Mon–Thu 7:30am–4:30pm · Fri 7:00am–4:00pm",
+    "rating": 4.7,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Doctors", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Oral surgery", "in Ocala"],
+    "sub": "Referral from your dentist is required",
+    "cta": "Book appointment",
+    "image": "img/slide-team.jpg",
+    "pos": "55% 20%"
+  },
+  "services": [
+    { "title": "Dental implants", "desc": "Planning and placement of implants to replace one or more missing teeth.", "color": "accent" },
+    { "title": "Wisdom teeth", "desc": "Extraction of diseased or impacted teeth, the mainstay of our practice.", "color": "white" },
+    { "title": "Jaw surgery", "desc": "Corrective surgery for growth abnormalities of the jaws and facial bones.", "color": "lilac" },
+    { "title": "Facial trauma", "desc": "Repair of facial injuries, including fractured jaw and facial bones.", "color": "green" }
+  ],
+  "about": {
+    "title": "Full-scope oral surgery",
+    "stats": [
+      { "v": "2", "l": "Board-certified surgeons" },
+      { "v": "4.7", "l": "Google rating" },
+      { "v": "15", "l": "Dr. Rosario’s Navy years" }
+    ],
+    "image": "img/surgical-team.jpg"
+  },
+  "selector": {
+    "title": "What can we help you with?",
+    "lead": "Pick a treatment to see what is involved.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "lower", "up": [], "low": [3, 10] },
+        "title": "Dental implant surgery",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Replace one or more missing teeth", "Planned and placed by our surgeons", "IV conscious sedation in some cases", "Bone and soft tissue reconstruction"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Wisdom teeth",
+        "sub": "Impacted teeth",
+        "vis": { "type": "tooth" },
+        "title": "Wisdom tooth removal",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Diseased or impacted teeth removed", "Consultation and treatment plan first", "Anesthesia options in our office"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Jaw surgery",
+        "sub": "Corrective surgery",
+        "vis": { "type": "tooth" },
+        "title": "Orthognathic surgery",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Moves the jaws to correct position", "Improves bite and facial appearance", "Performed under general anesthesia", "Usually combined with orthodontics"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Anesthesia",
+        "sub": "Sedation options",
+        "vis": { "type": "tooth" },
+        "title": "Anesthesia and sedation",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["General anesthesia or deep sedation", "Conscious sedation", "Monitored during and after surgery"],
+        "cta": "Ask about this option"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our dental experts",
+    "members": [
+      { "name": "Dr. Luis F. Rosario", "role": "Oral & maxillofacial surgeon", "years": "Diplomate since 2004", "photo": "img/team1.jpg", "pos": "50% 15%" },
+      { "name": "Dr. David Montgomery", "role": "Oral & maxillofacial surgeon", "years": "Board certified", "photo": "img/team2.jpg", "pos": "50% 15%" },
+      { "name": "Melanie Roweton", "role": "Practice manager", "years": "With us since 1996", "photo": "img/team3.jpg", "pos": "50% 15%" },
+      { "name": "Danielle", "role": "Surgical team leader", "years": "With us since 2018", "photo": "img/team4.jpg", "pos": "50% 15%" },
+      { "name": "Holly", "role": "Surgical assistant", "years": "In dentistry since 2011", "photo": "img/team5.jpg", "pos": "50% 15%" }
+    ]
+  },
+  "reviews": [
+    { "name": "Doris Jusino", "rating": 5, "src": "Google review", "quote": "Dr. Rosario was wonderful. He explained the procedure and *answered all my questions*. He is such a *joy to speak with*." },
+    { "name": "Rich Lohbauer", "rating": 5, "src": "Google review", "quote": "They take the time to answer any questions regarding your procedure and *put you at ease*. At each stage both prior to and post surgery they *truly care* for your health." },
+    { "name": "Drae Centonze", "rating": 5, "src": "Google review", "quote": "I had wisdom tooth surgery done and his *knowledge, empathy, and skills* are unmatched." }
+  ],
+  "locations": [
+    {
+      "city": "Ocala",
+      "addr": "212 South Magnolia Avenue, Ocala, FL 34471",
+      "hours": "Mon–Thu 7:30am–4:30pm · Fri 7:00am–4:00pm",
+      "image": "img/contact.jpg",
+      "pos": "55% 50%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Ocala+Oral+Surgery/@29.184443,-82.1372065,17z/data=!4m6!3m5!1s0x88e7d5e629bcdc4f:0x1ab3040a0d513e7f!8m2!3d29.184443!4d-82.1372065!16s%2Fg%2F11h002n_ms"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook"],
+    "consult": [],
+    "terms": false
+  }
+}

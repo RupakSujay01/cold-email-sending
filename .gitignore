@@ -1,0 +1,4 @@
+node_modules/
+clinics/*/out/
+*.webm
+.selfcheck/

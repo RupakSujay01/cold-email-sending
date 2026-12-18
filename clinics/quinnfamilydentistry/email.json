@@ -1,0 +1,11 @@
+{
+  "clinic": "Dr. Quinn Family Dentistry",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that your team made otherwise dreaded dental appointments fun, easy and relaxing, and another was pleasantly surprised to get a next-day appointment as a brand-new patient.",
+  "evidence": "Patient testimonials on https://www.quinnfamilydentistry.com/ : \"They make otherwise dreaded dental appointments fun, easy and relaxing.\" and \"I was pleasantly surprised when I got a next day appointment (being as I had never been there before)!!\"",
+  "siteNote": "Your opening hours are only listed on the Contact page, so someone on a phone who lands on your home page has to look for when you're open.",
+  "siteEvidence": "At 390px phone width the home page (https://www.quinnfamilydentistry.com/) shows the phone number and address in the footer but no hours; 'Monday: 8AM-4PM ... Friday: 8AM-1PM' appears only on https://www.quinnfamilydentistry.com/contact-us/.",
+  "toEmail": "quinndentistry1@gmail.com",
+  "toEmailEvidence": "https://www.quinnfamilydentistry.com/contact-us/ - \"Email: quinndentistry1@gmail.com\" (also in the site footer)"
+}

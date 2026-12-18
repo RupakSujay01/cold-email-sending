@@ -1,0 +1,115 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "World Dental",
+    "logo": "World",
+    "city": "Ocala",
+    "phone": "(352) 854-7070",
+    "email": "worlddental200@gmail.com",
+    "hours": "Mon–Thu 8:00 AM–5:00 PM",
+    "rating": 4.8,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Dental", "care in", "Ocala"],
+    "sub": "Call to book your visit",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "50% 34%"
+  },
+  "services": [
+    { "title": "Dental implants", "desc": "Standard and mini implants to replace missing teeth or support dentures.", "color": "accent" },
+    { "title": "Crowns & dentures", "desc": "Crowns, bridges and full or partial dentures to restore your bite.", "color": "white" },
+    { "title": "Cosmetic dentistry", "desc": "Veneers, bonding and whitening for a brighter, more even smile.", "color": "lilac" },
+    { "title": "Emergency care", "desc": "Same-day treatment for dental emergencies.", "color": "green" }
+  ],
+  "about": {
+    "title": "Care from Dr. Lauzan",
+    "stats": [
+      { "v": "4.8", "l": "Google rating" },
+      { "v": "3D", "l": "Cone beam CT scans" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Standard and mini",
+        "vis": { "type": "arch", "active": "upper", "up": [3, 10], "low": [] },
+        "title": "Dental implants",
+        "price": "",
+        "bullets": ["Standard and mini implants", "3D cone beam CT imaging", "Mini implants to support dentures"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "In office or at home",
+        "vis": { "type": "shade" },
+        "title": "Teeth whitening",
+        "price": "",
+        "bullets": ["ZOOM! chairside whitening", "Custom take-home trays and gel", "Exam and cleaning come first"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Invisalign",
+        "sub": "Clear aligners",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Invisalign",
+        "price": "",
+        "bullets": ["Clear, removable aligners", "Part of our orthodontic services", "Clear and traditional braces too"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Dental cleanings",
+        "sub": "Keep it healthy",
+        "vis": { "type": "tooth" },
+        "title": "Cleanings and gum care",
+        "price": "",
+        "bullets": ["Dental cleanings", "Scaling and root planing", "Digital X-rays"],
+        "cta": "Book a cleaning"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "David Organek",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "The doctor and her support people are the best. They made me *feel right at home* and they were very good at *explaining my treatment plan*."
+    },
+    {
+      "name": "Omari Powis",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "*Awesome place* with *great staff*. Definitely will be my main dental care office."
+    },
+    {
+      "name": "Nancy S.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "I really like *Dr. Lauzan and the staff* at World Dental."
+    }
+  ],
+  "locations": [
+    {
+      "city": "Ocala",
+      "addr": "8810 SW Highway 200, Ste 101, Ocala, FL 34481",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM",
+      "image": "img/location.jpg",
+      "pos": "50% 30%",
+      "mapImage": "img/map.jpg",
+      "mapUrl": "https://www.google.com/maps/place/World+Dental+Associates/@29.070732,-82.265237,17z/data=!3m1!4b1!4m6!3m5!1s0x88e8791ba2f0e105:0x337d05ef5e1c97e!8m2!3d29.070732!4d-82.265237"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook"],
+    "consult": [],
+    "terms": false
+  }
+}

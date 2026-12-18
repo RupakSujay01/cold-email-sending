@@ -1,0 +1,11 @@
+{
+  "clinic": "Advanced Dental Arts",
+  "city": "Tampa",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that everyone is friendly and professional and that they really care about you and your dental needs, and another called a dentist there very patient.",
+  "evidence": "\"Every one is friendly and professional. They really care about you and your dental needs.\" and \"Dr. Greg Stoici is a pro and very patient.\" — testimonials on https://advanceddentalarts.com/",
+  "siteNote": "On a phone, the home page doesn't show a phone number to tap, so patients have to open a location page to find one.",
+  "siteEvidence": "390px screenshots and page text of https://advanceddentalarts.com/: no phone number or tap-to-call link on the home page (siteshot: tap-to-call links: 0); numbers are only on the /locations/ pages.",
+  "toEmail": "info@advanceddentalarts.com",
+  "toEmailEvidence": "https://www.facebook.com/AdvanceddentalartsFL — listing text: \"info@advanceddentalarts.com\""
+}

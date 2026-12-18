@@ -1,0 +1,234 @@
+{
+  "theme": {
+    "navy": "#0E1B3D",
+    "brand": "#2A55E5",
+    "accent": "#8FB0F7"
+  },
+  "clinic": {
+    "name": "Dental Express",
+    "logo": "Dental Express",
+    "logoImg": "img/logo.png",
+    "city": "Oklahoma City",
+    "phone": "(405) 212-4549",
+    "email": "office@dentalexpressok.com",
+    "hours": "Mon–Sat · closed Wed",
+    "rating": 4.8,
+    "reviewCount": "XXX",
+    "logoKind": "full"
+  },
+  "nav": [
+    "Home",
+    "Services",
+    "Specials",
+    "New patients",
+    "Reviews",
+    "Book"
+  ],
+  "hero": {
+    "lines": [
+      "Smiles for",
+      "the whole",
+      "family"
+    ],
+    "sub": "New patients welcome · open Saturdays",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "50% 60%"
+  },
+  "services": [
+    {
+      "title": "Preventive care",
+      "desc": "Exams, cleanings and digital x-rays that catch problems early.",
+      "color": "accent"
+    },
+    {
+      "title": "Cosmetic dentistry",
+      "desc": "Whitening, bonding and veneers for a smile you're proud of.",
+      "color": "white"
+    },
+    {
+      "title": "Implants & restorative",
+      "desc": "Implants, crowns, bridges, dentures and fillings that last.",
+      "color": "lilac"
+    },
+    {
+      "title": "Braces & aligners",
+      "desc": "Braces, ClearCorrect aligners and retainers for all ages.",
+      "color": "green"
+    }
+  ],
+  "about": {
+    "title": "Dental care for all ages",
+    "stats": [
+      {
+        "v": "4.8",
+        "l": "Google rating"
+      },
+      {
+        "v": "9",
+        "l": "Treatment areas"
+      },
+      {
+        "v": "5",
+        "l": "Days a week"
+      }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": {
+          "type": "arch",
+          "active": "upper",
+          "up": [
+            5
+          ],
+          "low": []
+        },
+        "title": "Single implant package",
+        "pre": "Starting from",
+        "price": "$3,999",
+        "bullets": [
+          "Implant placement and restoration",
+          "Bone grafting and sinus lift available",
+          "Crowns, bridges and dentures too"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "Sensational Smiles",
+        "vis": {
+          "type": "shade"
+        },
+        "title": "Sensational Smiles whitening",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": [
+          "A current special at the office",
+          "Bonding and veneers also available",
+          "Call or book online to confirm the price"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Braces & aligners",
+        "sub": "Straighter teeth",
+        "vis": {
+          "type": "arch",
+          "active": "both",
+          "up": [],
+          "low": [],
+          "tray": true
+        },
+        "title": "Smiles orthodontic evaluation",
+        "pre": "6-month evaluation",
+        "price": "Free",
+        "bullets": [
+          "Braces, ClearCorrect and aligners",
+          "Retainers available",
+          "Mention the offer when you book"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Exams & cleanings",
+        "sub": "Keep it healthy",
+        "vis": {
+          "type": "tooth"
+        },
+        "title": "New patient exam",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": [
+          "Comprehensive oral examination",
+          "Full mouth digital x-rays",
+          "Oral cancer screening",
+          "Teeth cleaning"
+        ],
+        "cta": "Book a check-up"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Brandi S.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "*Very professional* establishment! Amazing service with the staff and doctor. Excellent special offers for the service."
+    },
+    {
+      "name": "Shruti B.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "The staff was excellent and Dr Abe was the *most gentle and caring dentist* I have ever had."
+    },
+    {
+      "name": "Carlos G.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "Had a *good experience* Dr Peck and Jess were very helpful answering all my questions and making sure nothing hurt."
+    },
+    {
+      "name": "Juana M.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "I love how *everyone is bilingual* even the doctor. I would totally recommend this place."
+    }
+  ],
+  "locations": [
+    {
+      "city": "Oklahoma City",
+      "addr": "2712 SW 29th St, Oklahoma City, OK 73119",
+      "hours": "Mon–Sat, closed Wed",
+      "image": "img/loc1.jpg",
+      "pos": "92% 38%",
+      "hoursList": [
+        [
+          "Monday",
+          "9:00 am – 5:00 pm"
+        ],
+        [
+          "Tuesday",
+          "9:00 am – 5:00 pm"
+        ],
+        [
+          "Wednesday",
+          "Closed"
+        ],
+        [
+          "Thursday",
+          "8:00 am – 7:00 pm"
+        ],
+        [
+          "Friday",
+          "8:00 am – 5:00 pm"
+        ],
+        [
+          "Saturday",
+          "8:00 am – 1:00 pm"
+        ]
+      ],
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://maps.app.goo.gl/SPHZep7hKLyu9Tzy5"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": [
+      "Facebook",
+      "Instagram"
+    ],
+    "consult": [],
+    "terms": false
+  }
+}

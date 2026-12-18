@@ -1,0 +1,123 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Fairway Dental",
+    "logo": "Fairway Dental",
+    "city": "Myrtle Beach",
+    "phone": "(843) 839-9552",
+    "email": "info@fairwaydentalmb.com",
+    "hours": "Mon–Thu 8:00–5:00 · Fri closed",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "About us", "Contact", "Book"],
+  "hero": {
+    "lines": ["Family &", "cosmetic", "dentistry"],
+    "sub": "Myrtle Beach, SC family dentist",
+    "cta": "Book appointment",
+    "image": "img/banner1.jpg.jpg",
+    "pos": "80% 40%"
+  },
+  "services": [
+    { "title": "Family dentistry", "desc": "Care for children, teens and adults, with early check-ups for the youngest patients.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "Veneers, crowns, composite fillings and teeth whitening for a smile you love.", "color": "white" },
+    { "title": "Dental implants", "desc": "A secure, natural-looking replacement for one or more missing teeth.", "color": "lilac" },
+    { "title": "Sedation dentistry", "desc": "Nitrous oxide and oral sedation options to help you relax in the chair.", "color": "green" }
+  ],
+  "about": {
+    "title": "Family & cosmetic care",
+    "stats": [
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "4", "l": "Days open per week" },
+      { "v": "9", "l": "Treatment areas" }
+    ],
+    "image": "img/family.png.png"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is involved.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "both", "up": [3, 10], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": [
+          "Titanium posts set into the jaw",
+          "Ceramic-like crown on top",
+          "Do not rely on neighbouring teeth",
+          "Crown can be replaced without removing the post"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Cosmetic dentistry",
+        "sub": "Veneers and whitening",
+        "vis": { "type": "shade" },
+        "title": "Cosmetic treatments",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": [
+          "Porcelain veneers",
+          "Porcelain crowns",
+          "Composite fillings",
+          "Teeth whitening"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Sedation dentistry",
+        "sub": "Relax during your visit",
+        "vis": { "type": "tooth" },
+        "title": "Sedation options",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": [
+          "Nitrous oxide (laughing gas)",
+          "Oral sedation in pill form",
+          "Medical history reviewed first"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Family dentistry",
+        "sub": "Care for all ages",
+        "vis": { "type": "tooth" },
+        "title": "Family dental care",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": [
+          "Early age check-ups",
+          "Orthodontic guidance in teen years",
+          "Patients of all ages welcome"
+        ],
+        "cta": "Book a check-up"
+      }
+    ]
+  },
+  "locations": [
+    {
+      "city": "Myrtle Beach",
+      "addr": "960 Cipriana Dr., #B6, Myrtle Beach, SC 29572",
+      "hours": "Mon–Thu 8:00–5:00 · Fri closed",
+      "image": "img/family.png.png",
+      "pos": "50% 40%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://maps.google.com/maps?ll=33.760808,-78.813982&z=16&t=m&hl=en&gl=US"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "YouTube"],
+    "consult": [],
+    "terms": false
+  }
+}

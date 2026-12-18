@@ -1,0 +1,9 @@
+{
+  "clinic": "Allin Family Dentistry",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that they have severe anxiety around dentists, and that your team worked with it and was incredibly nice and helpful.",
+  "evidence": "Google review (saved in clinics/allinfamilydentistry/data.json): \"I have severe anxiety, especially with dentists. They were so incredibly nice and helpful. They worked with my anxiety and that's a huge plus for me.\"",
+  "toEmail": "office@allinfamilydentistry.com",
+  "toEmailEvidence": "https://www.allinfamilydentistry.com/ - mailto link and text \"office@allinfamilydentistry.com\" on the home page"
+}

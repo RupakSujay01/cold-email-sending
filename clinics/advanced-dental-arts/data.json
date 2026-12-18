@@ -1,0 +1,131 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Advanced Dental Arts",
+    "logo": "Advanced Dental Arts",
+    "logoImg": "img/logo.png.png",
+    "logoKind": "full",
+    "city": "Tampa",
+    "phone": "(813) 973-8555",
+    "email": "info@advanceddentalarts.com",
+    "hours": "Mon–Thu 8:00–5:00 · Fri 8:00–3:00",
+    "rating": "X.X",
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "About us", "Locations", "Book"],
+  "hero": {
+    "lines": ["Committed", "to", "excellence"],
+    "sub": "Because your smile is our passion",
+    "cta": "Book an appointment",
+    "image": "img/hero.png.png",
+    "pos": "50% 30%"
+  },
+  "services": [
+    { "title": "General dentistry", "desc": "Cleanings, exams and restorative care to support your oral health.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "Fix chips, gaps and discoloration with veneers and whitening.", "color": "white" },
+    { "title": "Dental implants", "desc": "Permanent, natural-looking replacements for missing teeth.", "color": "lilac" },
+    { "title": "Emergency dentistry", "desc": "Fast care for urgent dental pain, trauma and infections.", "color": "green" }
+  ],
+  "about": {
+    "title": "Four convenient offices",
+    "stats": [
+      { "v": "4", "l": "Office locations" },
+      { "v": "12", "l": "Treatment areas" },
+      { "v": "5", "l": "Days open per week" }
+    ],
+    "image": "img/about.jpg.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "upper", "up": [0, 3, 5, 8, 10, 13], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["Permanent, natural-looking solution", "Restores full function", "Long-lasting smile"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Cosmetic dentistry",
+        "sub": "Veneers and whitening",
+        "vis": { "type": "shade" },
+        "title": "Cosmetic dentistry",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["Corrects chips, gaps, discoloration", "Custom solutions like veneers", "Whitening for a brighter smile"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Invisalign",
+        "sub": "Discreet straightening",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Orthodontics with Invisalign",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["Aligns your smile discreetly", "Advanced digital technology", "Retainers for lasting results"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "General dentistry",
+        "sub": "Cleanings and exams",
+        "vis": { "type": "tooth" },
+        "title": "Cleanings and exams",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["Routine cleanings and exams", "Restorative care", "Helps prevent dental issues"],
+        "cta": "Book a check-up"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our dental experts",
+    "members": [
+      { "name": "Dr. Dominick Catania", "role": "Board Certified Periodontist", "years": "","photo": "img/team1.jpg", "pos": "50% 25%" },
+      { "name": "Dr. Marianella Sierraalta", "role": "Prosthodontist", "years": "Over 30 years of experience", "photo": "img/team2.jpg", "pos": "50% 30%" }
+    ]
+  },
+  "reviews": [
+    { "name": "Mary Maker", "rating": 5, "src": "Patient review", "quote": "Every one is *friendly* and professional. They really *care about you* and your dental needs." },
+    { "name": "Thomas Langone", "rating": 5, "src": "Patient review", "quote": "Dr. Greg Stoici is a pro and *very patient*. My wife's denture issues were *taken care of*." },
+    { "name": "Eduardo Hernandez", "rating": 5, "src": "Patient review", "quote": "Excellent attention, punctuality and *professionalism*, I recommend them 100%" },
+    { "name": "Edward Aprile", "rating": 5, "src": "Patient review", "quote": "Did a *great job* and everyone is so nice" }
+  ],
+  "locations": [
+    {
+      "city": "New Port Richey",
+      "addr": "11414 Ridge Road, New Port Richey, FL 34654",
+      "hours": "Mon–Thu 8:00–5:00 · Fri 8:00–3:00",
+      "image": "img/loc2.webp.webp",
+      "pos": "50% 40%"
+    },
+    {
+      "city": "Citrus Park",
+      "addr": "6170 Gunn Highway, Tampa, FL 33625",
+      "hours": "Mon–Thu 8:00–5:00 · Fri 8:00–3:00",
+      "image": "img/loc4.png",
+      "pos": "50% 50%"
+    },
+    {
+      "city": "Lakeland",
+      "addr": "1218 West Daughtery Road, Lakeland, FL 33810",
+      "hours": "Mon–Thu 8:00–5:00 · Fri 8:00–3:00",
+      "image": "img/loc3.jpg",
+      "pos": "50% 40%"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "Instagram"],
+    "consult": [],
+    "terms": false
+  }
+}

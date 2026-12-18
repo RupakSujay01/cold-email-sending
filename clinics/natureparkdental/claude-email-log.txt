@@ -1,0 +1,7 @@
+I wrote `clinics/natureparkdental/email.json`. It's missing three fields, so the row will come out as needs_info.
+
+- **Observation:** it uses a real patient review from the "Happy Stories" section of natureparkdental.com. The patient says their extraction with Dr. Mousa was fast and painless after painful ones elsewhere, and that the staff make you feel at ease.
+- **No `toEmail`:** I found no real email address on the home page, the book-appointment page or the footer. The contact page is unfinished theme demo text (a dream-theme.com address), so I didn't use it. Both email fields are empty.
+- **No `siteNote`:** the home page shows reviews, hours, phone and a booking form, so I couldn't verify a gentle point from your allowed list. I didn't invent one, so `siteNote` and `siteEvidence` are omitted. I didn't open the phone screenshots.
+
+DONE

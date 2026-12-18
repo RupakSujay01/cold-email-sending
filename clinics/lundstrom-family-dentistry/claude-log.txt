@@ -1,0 +1,1 @@
+FAILED: fargodentist.net returns 403 and the Maps listing and Facebook gave no usable content (services, address, phone, photos), so I wrote no data.json and ran no build. QA.md documents the blockers.

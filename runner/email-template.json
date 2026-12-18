@@ -1,0 +1,44 @@
+{
+  "sender": { "name": "Rupak Sujay", "email": "connect@rithera.in", "address": "Hyderabad, Telangana, India" },
+  "withWebsite": {
+    "subject": "a little something I made for {clinic}",
+    "sources": {
+      "own": "using your own photos and your patients' words",
+      "current": "using what's on your current site"
+    },
+    "body": [
+      "Hi,",
+      "I was looking at dental clinics around {city} and {clinic} caught my eye. {observation} {site_note}",
+      "So I took a shot at redesigning your homepage, {sources}, just to see what it could look like:\n{link}",
+      "This is a demo version, not a finished site. I used what's on your current site, so please excuse anything that's out of date. If you like the direction, we can change it however you prefer, or build on it with more pages, your services, your team, or anything else you'd like to show.",
+      "A clear, modern website can help new patients find you online, trust you faster and get in touch, and gives your good reputation a proper home.",
+      "I'd be happy to hear from you. If you're open to it, a short reply or a quick chat about it would be great.",
+      "Thank you for your time.",
+      "{sender_name}\n{sender_email} · {sender_address}",
+      "P.S. If this isn't for you, just reply \"no\" and I won't write again."
+    ]
+  },
+  "noWebsite": {
+    "subject": "an idea for {clinic}'s website",
+    "body": [
+      "Hi,",
+      "I came across {clinic} on Google Maps while looking at dental clinics in {city}. {observation} That's a great reputation to have. But when someone taps the website button, there isn't one yet.",
+      "So I made a quick idea of what a simple homepage could look like for you, using only what's already public about you, like your photos, hours and reviews:\n{link}",
+      "Please treat this as a demo version, not the final one. Some details may not match your clinic exactly, since I only had public information to go on, and a few parts are just starting points. If it's something you like, we can shape it around your preferences, and add things like online appointments, a call button or anything else you'd want.",
+      "A website gives people searching for a dentist nearby a place to find you, see what your patients say about you, and reach out right away.",
+      "I'd be happy to hear from you. If you're open to it, a short reply or a quick chat about it would be great.",
+      "Thank you for your time.",
+      "{sender_name}\n{sender_email} · {sender_address}",
+      "P.S. If this isn't for you, just reply \"no\" and I won't write again."
+    ]
+  },
+  "followUp": {
+    "subject": "(same subject as the first email)",
+    "body": [
+      "Hi,",
+      "Just moving this back up in case it got buried: {link}",
+      "If it's not for you, no worries at all. A quick \"no\" is totally fine and I'll leave you be.",
+      "{sender_name}"
+    ]
+  }
+}

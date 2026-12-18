@@ -1,0 +1,1 @@
+FAILED: greenbergdental.com returns 403 to the fetcher on every page I tried, and the Internet Archive is offline. Google Maps has no services, photos, reviews or email, and the chain has 10+ offices, so I wrote only `QA.md` and no `data.json` or `email.json`.

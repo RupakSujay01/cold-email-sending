@@ -1,0 +1,53 @@
+{
+  "theme": {"navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7"},
+  "clinic": {
+    "name": "Adair Family Dentistry",
+    "logo": "Adair Family Dentistry",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Spartanburg",
+    "phone": "(864) 573-9254",
+    "email": "",
+    "hours": "Mon–Thu 7:30–4:30 · Fri 8:00–12:00",
+    "rating": 5.0,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "Our Office", "About", "Book"],
+  "hero": {
+    "lines": ["Dental care", "focused", "on you"],
+    "sub": "Personal attention and care for every patient",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "70% 40%"
+  },
+  "services": [
+    {"title": "Family dentistry", "desc": "Quality, caring dental care for adults and children of all ages.", "color": "accent"},
+    {"title": "Same-day crowns", "desc": "In-house CEREC crowns and restorations in just one visit.", "color": "white"},
+    {"title": "Dental implants", "desc": "A permanent choice for replacing missing teeth.", "color": "lilac"},
+    {"title": "Cosmetic dentistry", "desc": "Advanced aesthetic procedures for a smile you love.", "color": "green"}
+  ],
+  "reviews": [
+    {"name": "Terrye F.", "rating": 5, "src": "Patient review", "quote": "Everyone including the dentist was very friendly and personable, which made an otherwise stressful situation very *calming*."},
+    {"name": "Amber J.", "rating": 5, "src": "Patient review", "quote": "He asked me how I was doing the entire time while getting the teeth extracted and made sure I was *very comfortable*."},
+    {"name": "Susan O.", "rating": 5, "src": "Patient review", "quote": "The staff is so incredibly friendly! They make going to the dentist such a *nice experience*!"}
+  ],
+  "locations": [
+    {
+      "city": "Spartanburg",
+      "addr": "811 E Main St, Spartanburg, SC 29302",
+      "hours": "Mon–Thu 7:30–4:30 · Fri 8:00–12:00",
+      "image": "img/hero.jpg",
+      "pos": "70% 40%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Adair+Family+Dentistry/@34.9577007,-81.9097669,17z/data=!3m1!4b1!4m6!3m5!1s0x8857759d42a9e659:0xcc73ac609118411a!8m2!3d34.9577007!4d-81.9097669"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "Instagram"],
+    "consult": [],
+    "terms": true
+  }
+}

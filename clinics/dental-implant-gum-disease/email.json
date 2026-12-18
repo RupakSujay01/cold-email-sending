@@ -1,0 +1,11 @@
+{
+  "clinic": "Carolina Periodontics and Dental Implants",
+  "city": "Spartanburg",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that Dr. Baxter calmed them, explained their options and did not pressure them, and even called over the weekend to be sure they were okay.",
+  "evidence": "\"Dr. Baxter calmed me, explained my options, and did not pressure me in any way.\" and \"She even called me over the weekend to be sure I was okay.\" - patient testimonial (C.B.) on https://carolinaperioandimplants.com/reviews",
+  "siteNote": "On a phone, your home page doesn't show any of those kind patient reviews; they only appear on the separate Reviews page.",
+  "siteEvidence": "390px screenshots of https://carolinaperioandimplants.com/ show logo photo, Dr. Baxter's name, contact button and Spartanburg photos, with no testimonials; reviews are only at /reviews.",
+  "toEmail": "frontdesk@carolinaperioandimplants.com",
+  "toEmailEvidence": "https://carolinaperioandimplants.com/ - Contact Us section: \"frontdesk@carolinaperioandimplants.com\""
+}

@@ -1,0 +1,112 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Nature Park Dental",
+    "logo": "Nature Park Dental",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Ocala",
+    "phone": "(352) 732-5555",
+    "email": "",
+    "hours": "Mon–Thu 8:00–17:00 · Fri by appointment",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Healthier,", "brighter", "smiles"],
+    "sub": "Ocala’s family dentist",
+    "cta": "Request appointment",
+    "image": "img/hero.jpg",
+    "pos": "50% 45%"
+  },
+  "services": [
+    { "title": "Dental implants", "desc": "Replace a missing tooth or teeth, or add stability to loose dentures.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "A smile makeover with veneers or crowns.", "color": "white" },
+    { "title": "Teeth whitening", "desc": "Zoom Whitening as well as take-home options.", "color": "lilac" },
+    { "title": "Root canals", "desc": "Toothache or infection? A painless root canal can address that.", "color": "green" }
+  ],
+  "about": {
+    "title": "Committed to excellence",
+    "stats": [
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "2", "l": "Dentists" },
+      { "v": "6", "l": "Procedure areas" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see more.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "upper", "up": [3, 10], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": ["Replace a missing tooth or teeth", "Stability for loose dentures", "Most PPO plans and CareCredit"],
+        "cta": "Ask about implants"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "Zoom or take-home",
+        "vis": { "type": "shade" },
+        "title": "Teeth whitening",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": ["Zoom Whitening", "Take-home options", "Most PPO plans and CareCredit"],
+        "cta": "Ask about whitening"
+      },
+      {
+        "label": "Invisalign",
+        "sub": "No metal wires",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Invisalign",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": ["An alternative to metal braces", "Free 2nd opinion available", "Most PPO plans and CareCredit"],
+        "cta": "Ask about Invisalign"
+      },
+      {
+        "label": "Root canals",
+        "sub": "Toothache or infection",
+        "vis": { "type": "tooth" },
+        "title": "Root canal treatment",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": ["For toothache or infection", "Free 2nd opinion available", "Most PPO plans and CareCredit"],
+        "cta": "Ask about root canals"
+      }
+    ]
+  },
+  "reviews": [
+    { "name": "Rhonda R", "rating": 5, "src": "Patient review", "quote": "I’ve had extractions done elsewhere with pain but Dr. Mousa is the man. It was the *fastest extraction* with *NO discomfort.*" },
+    { "name": "Paloma B", "rating": 5, "src": "Patient review", "quote": "Angela give me an excellent service! She was *very attentive and professional.* I’m so happy with my dental work!!!!" },
+    { "name": "Martin D", "rating": 5, "src": "Patient review", "quote": "I have been coming here for years. If you’re looking for a *great family dentist* then Dr. Helmy is the right person." }
+  ],
+  "locations": [
+    {
+      "city": "Ocala",
+      "addr": "2843 SE 17th St, Ocala, FL 34471",
+      "hours": "Mon–Thu 8:00–17:00 · Fri by appointment",
+      "image": "img/storefront.jpg",
+      "pos": "42% 50%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Nature+Park+Dental/@29.1717737,-82.0975421,17z/data=!3m1!4b1!4m6!3m5!1s0x88e7d33a8c709a1d:0x78983976e1b2502e!8m2!3d29.1717737!4d-82.0975421!16s%2Fg%2F1x5qtlx8"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": [],
+    "consult": ["2nd opinion", "Treatment options"],
+    "terms": false
+  }
+}

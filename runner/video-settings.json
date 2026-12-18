@@ -1,0 +1,17 @@
+{
+  "width": 1440,
+  "height": 900,
+  "fps": 60,
+  "crf": 18,
+  "minTotalSeconds": 13,
+  "maxTotalSeconds": 16,
+  "scrollPxPerSecond": 300,
+  "startHoldSeconds": 1.4,
+  "endHoldSeconds": 1.2,
+  "pauseSeconds": 0.45,
+  "sectionPauses": { ".sel": 1.9 },
+  "minLegSeconds": 0.6,
+  "loadAllowanceSeconds": 0.3,
+  "easing": "easeInOutSine",
+  "sections": [".svc", ".about", ".sel", ".teamband", ".rev", ".loc"]
+}

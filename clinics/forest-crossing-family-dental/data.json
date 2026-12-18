@@ -1,0 +1,62 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Forest Crossing Family Dental",
+    "logo": "Forest Crossing",
+    "logoImg": "img/logo.png.jpg",
+    "logoKind": "full",
+    "city": "Myrtle Beach",
+    "phone": "(843) 903-4700",
+    "email": "businessofficefcfd14@gmail.com",
+    "hours": "Mon–Thu 9:00–5:00 · Fri by appointment",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "About", "Services", "Contact", "Book"],
+  "hero": {
+    "lines": ["One step", "closer to", "your smile"],
+    "sub": "Dentist for patients of all ages",
+    "cta": "Call us",
+    "image": "img/hero.jpg.jpg",
+    "pos": "50% 60%"
+  },
+  "services": [
+    { "title": "Comprehensive oral exam", "desc": "Digital X-rays and photos reviewed with you on a large screen.", "color": "accent" },
+    { "title": "Dental implants", "desc": "A post that replaces the tooth root and supports a custom crown.", "color": "white" },
+    { "title": "Cosmetic dentistry", "desc": "Veneers, bonding and more for a confident, healthy smile.", "color": "lilac" },
+    { "title": "Crowns & bridges", "desc": "Restorative care, including same day crowns and root canals.", "color": "green" }
+  ],
+  "about": {
+    "title": "Care for all ages",
+    "stats": [
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "15", "l": "Services offered" }
+    ],
+    "image": "img/tech2.jpg.jpg"
+  },
+  "reviews": [
+    { "name": "Aiman F.", "rating": 5, "src": "Patient review", "quote": "They were very organized, professional, and made me feel *completely comfortable* throughout my visit." },
+    { "name": "Candy Y.", "rating": 5, "src": "Patient review", "quote": "The entire staff, and doctor were friendly, down to earth, thorough, and patient. *Listened, explained*, and made the whole process positive." },
+    { "name": "Serg K.", "rating": 5, "src": "Patient review", "quote": "The front desk is *warm, welcoming*, and incredibly organized – scheduling appointments is always *hassle-free*." },
+    { "name": "Barbara N.", "rating": 5, "src": "Patient review", "quote": "Everyone definitely made me feel *at ease* and they took *a lot of time* with me." }
+  ],
+  "locations": [
+    {
+      "city": "Myrtle Beach",
+      "addr": "4999 Carolina Forest Blvd Suite 14, Myrtle Beach, SC 29579",
+      "hours": "Mon–Thu 9:00–5:00 · Fri by appointment",
+      "image": "img/welcome.png.jpg",
+      "pos": "50% 40%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://maps.app.goo.gl/7Ajyo49hvT9WRpUx6"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": [],
+    "consult": [],
+    "terms": true
+  }
+}

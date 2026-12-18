@@ -1,0 +1,11 @@
+{
+  "clinic": "Ocala Oral Surgery",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "Several patients mention that your team answers their questions and puts them at ease, and one wrote that Dr. Rosario explained the procedure and was a joy to speak with.",
+  "evidence": "Google reviews (as republished at https://reviews.birdeye.com/luis-f-rosario-dds-155340841442522, saved in clinics/ocala-oral-surgery/reviews-source.txt): \"They take the time to answer any questions regarding your procedure and put you at ease.\" and \"He explained the procedure and answered all my questions. He is such a joy to speak with.\"",
+  "siteNote": "Those kind words live on Google, while your website itself doesn't show any patient reviews, only a link that sends visitors to Google to read them.",
+  "siteEvidence": "Home page https://www.ocalaoralsurgery.com/ (text and 390px screenshots) has no testimonials; https://www.ocalaoralsurgery.com/patient-info/read-and-leave-review/ only says 'Click below to read our Google Reviews' with a link to g.page/r/CX8-UQ0KBLMaEAg/review. Phone and hours are clearly visible on the phone view.",
+  "toEmail": "frontdesk@OcalaOralSurgery.com",
+  "toEmailEvidence": "https://www.ocalaoralsurgery.com/contact-us/ - under 'Call or Email Us': \"frontdesk@OcalaOralSurgery.com\""
+}

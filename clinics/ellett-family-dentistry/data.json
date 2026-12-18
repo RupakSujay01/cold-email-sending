@@ -1,0 +1,48 @@
+{
+  "theme": {"navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7"},
+  "clinic": {
+    "name": "Ellett Family Dentistry",
+    "logo": "Ellett Family Dentistry",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Spartanburg",
+    "phone": "(864) 582-3031",
+    "email": "Acjagmc2@aol.com",
+    "hours": "Call (864) 582-3031",
+    "rating": "",
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "Locations", "Contact", "Book"],
+  "hero": {
+    "lines": ["Dental care", "for every", "family"],
+    "sub": "Comprehensive dental care in Spartanburg, SC",
+    "cta": "Make appointment",
+    "image": "img/hero.jpg",
+    "pos": "60% 40%"
+  },
+  "services": [
+    {"title": "Teeth cleaning", "desc": "Part of a routine checkup, cleanings remove plaque for better hygiene.", "color": "accent"},
+    {"title": "Dental crowns", "desc": "A cap placed over a tooth to treat a large cavity and stop it spreading.", "color": "white"},
+    {"title": "Dental implants", "desc": "A tooth’s root is replaced permanently by a stronger implant.", "color": "lilac"},
+    {"title": "Cosmetic dentistry", "desc": "Any procedure that improves your smile, such as whitening or replacements.", "color": "green"}
+  ],
+  "locations": [
+    {
+      "city": "Spartanburg",
+      "addr": "460 St Andrews St, Spartanburg, SC",
+      "hours": "Call (864) 582-3031",
+      "image": "img/loc.jpg",
+      "pos": "40% 40%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Ellett+Family+Dentistry/@34.9438419,-81.9133226,17z"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "Instagram", "LinkedIn"],
+    "consult": [],
+    "terms": true
+  }
+}

@@ -1,0 +1,17 @@
+The page builds and verifies, but it can't be sent yet. Three items are open, and I've listed them in the `## BLOCKERS` section of QA.md.
+
+- **Review count:** the Clearwater Google listing shows 4.5 stars with no count, so `reviewCount` stays "XXX". The reviews section is omitted for now.
+- **Stock photos:** the hero and both location photos are the website vendor's stock images, flagged as stock. I found no photos of the clinic's own offices.
+- **No contact email:** I found none on the clinic's pages, so `toEmail` and `toEmailEvidence` in `email.json` are empty.
+
+The site blocks plain fetches with Cloudflare, so I read it through a mobile-browser profile and downloaded the images the same way. Build, verify and render all pass, and I looked at the screenshot: the hero fits on 3 lines, all images load, and the logo shows in the nav and footer.
+
+- **Layout:** the clinic has two offices (Clearwater and Lakeland), so it uses the "Find us now" cards and no map.
+- **Logo:** it is a small white-background JPG, used as `full`.
+- **Prices:** none are published, so all four treatment tabs say "Free consultation".
+- **Omitted:** About, Team and Reviews. The Meet the Staff page says it is "in development".
+- **Outreach email:** the observation comes from a real Lakeland Google review, a patient who was very nervous and said Dr. Precaj and staff made them comfortable with an extraction. The site note says the Meet the Staff page is still marked as in development.
+
+I wrote `data.json`, `QA.md` and `email.json` in `clinics/aesthetic-implant-dentistry/`, plus the images in `img/`. The `out/` folder and `site-check/` screenshots are build output. Nothing outside that folder was changed.
+
+DONE

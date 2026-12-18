@@ -1,0 +1,11 @@
+{
+  "clinic": "North Central Florida Endodontics",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "Several patients mention how kind and caring your team is, from the doctor to the office staff, and one called your Ocala team extremely patient and caring.",
+  "evidence": "Google reviews widget on https://ncfendodontics.com/ (saved in clinics/north-central-florida/src/reviews-source.txt): \"The Dr and office staff was very kind\"; \"Love them. Caring and compassionate\"; \"Extremely patient and caring team at the Ocala office.\"",
+  "siteNote": "Your locations page shows hours only as \"Open today\", so patients can't see which days each office is open.",
+  "siteEvidence": "https://ncfendodontics.com/locations (and 390px screenshots of the home page in site-check/): each office lists HOURS as \"Open today 08:00 am – 05:00 pm\" with no weekly schedule; no hours on the home page.",
+  "toEmail": "info@ncfendodontics.com",
+  "toEmailEvidence": "https://ncfendodontics.com/technology - \"available at any location at your request at info@ncfendodontics.com\" (also a mailto link on the page)"
+}

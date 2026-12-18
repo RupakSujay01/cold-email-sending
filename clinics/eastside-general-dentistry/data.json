@@ -1,0 +1,105 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Eastside General Dentistry",
+    "logo": "Eastside General",
+    "city": "Spartanburg",
+    "phone": "(864) 579-7833",
+    "email": "EastsideGeneralDentistry@HeartlandDentalCare.com",
+    "hours": "Mon–Thu 8:00–17:00",
+    "rating": 4.8,
+    "reviewCount": 795
+  },
+  "nav": ["Home", "Services", "About us", "Payment", "Book"],
+  "hero": {
+    "lines": ["Healthy", "smiles in", "Spartanburg"],
+    "sub": "Personalized care for your whole family",
+    "cta": "Schedule with us",
+    "image": "img/hero.jpg",
+    "pos": "30% 40%"
+  },
+  "services": [
+    { "title": "Restorative dentistry", "desc": "Repair and restore your smile with dentures, bridges and crowns.", "color": "accent" },
+    { "title": "Preventative care", "desc": "Cleanings, exams, sealants and custom mouth guards.", "color": "white" },
+    { "title": "Cosmetic dentistry", "desc": "Smile makeovers, tooth bonding and dental veneers.", "color": "lilac" },
+    { "title": "Emergency dentistry", "desc": "Relief for pain, cracked teeth and other urgent dental issues.", "color": "green" }
+  ],
+  "about": {
+    "title": "Care for the whole family",
+    "stats": [
+      { "v": "4.8", "l": "Google rating" },
+      { "v": "795", "l": "Google reviews" },
+      { "v": "18", "l": "Years of Dr. Hill's practice" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to know about?",
+    "lead": "Pick a treatment to see what is involved.",
+    "tabs": [
+      {
+        "label": "Dental crowns",
+        "sub": "Protect a weak tooth",
+        "vis": { "type": "tooth" },
+        "title": "Dental crowns",
+        "pre": "",
+        "price": "",
+        "np": "Priced after your exam",
+        "bullets": ["Custom cap for a damaged tooth", "Restores shape, size and function", "Materials chosen for each tooth"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Dentures",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "tooth" },
+        "title": "Dentures",
+        "pre": "",
+        "price": "",
+        "np": "Priced after your exam",
+        "bullets": ["Custom-made to replace teeth", "Helps you bite and speak clearly", "Supports your facial features"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Cleanings & exams",
+        "sub": "Keep it healthy",
+        "vis": { "type": "tooth" },
+        "title": "Dental cleanings & exams",
+        "pre": "",
+        "price": "",
+        "np": "Priced after your exam",
+        "bullets": ["Plaque and tartar removed", "Oral cancer screening", "Teeth cleaned and polished"],
+        "cta": "Book a check-up"
+      },
+      {
+        "label": "Root planing",
+        "sub": "Deep gum cleaning",
+        "vis": { "type": "tooth" },
+        "title": "Scaling and root planing",
+        "pre": "",
+        "price": "",
+        "np": "Priced after your exam",
+        "bullets": ["Targets plaque beneath the gums", "Non-surgical gum disease treatment", "Helps slow gum disease"],
+        "cta": "Ask about this option"
+      }
+    ]
+  },
+  "locations": [
+    {
+      "city": "Spartanburg",
+      "addr": "2445 E Main St, Spartanburg, SC 29307",
+      "hours": "Mon–Thu 8:00–17:00",
+      "image": "img/loc.jpg",
+      "pos": "50% 40%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Eastside+General+Dentistry/@34.9775008,-81.8736112,17z/data=!3m1!4b1!4m6!3m5!1s0x8857752e4f80db57:0xc41ae9faf7eb7767!8m2!3d34.9775008!4d-81.8736112"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Schedule with us",
+    "social": ["Facebook", "Instagram"],
+    "consult": [],
+    "terms": true
+  }
+}

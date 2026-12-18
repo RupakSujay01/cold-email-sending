@@ -1,0 +1,270 @@
+{
+  "theme": {
+    "navy": "#0E1B3D",
+    "brand": "#2A55E5",
+    "accent": "#8FB0F7"
+  },
+  "clinic": {
+    "name": "Brightline Dental",
+    "logo": "Brightline",
+    "city": "Manchester",
+    "phone": "+44 161 555 0142",
+    "email": "hello@brightline-demo.co.uk",
+    "hours": "Mon–Fri 8:00–18:00 · Sat 9:00–14:00",
+    "rating": 4.9,
+    "reviewCount": 312
+  },
+  "nav": [
+    "Home",
+    "Doctors",
+    "Services",
+    "About us",
+    "Reviews",
+    "Book"
+  ],
+  "hero": {
+    "lines": [
+      "Trusted",
+      "dental",
+      "care team"
+    ],
+    "sub": "Effortless online appointment scheduling",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "60% 40%"
+  },
+  "services": [
+    {
+      "title": "General dentistry",
+      "desc": "Check-ups, fillings and hygiene visits that keep your whole family’s smiles healthy.",
+      "color": "accent"
+    },
+    {
+      "title": "Cosmetic dentistry",
+      "desc": "Whitening, veneers and smile makeovers designed around your face and your goals.",
+      "color": "white"
+    },
+    {
+      "title": "Dental implants",
+      "desc": "Fixed, natural-looking replacements for one tooth, a full jaw or a full mouth.",
+      "color": "lilac"
+    },
+    {
+      "title": "Emergency care",
+      "desc": "Same-day appointments for toothache, broken teeth and urgent dental problems.",
+      "color": "green"
+    }
+  ],
+  "about": {
+    "title": "We have over 20 years of experience",
+    "stats": [
+      {
+        "v": "12k+",
+        "l": "Patients treated"
+      },
+      {
+        "v": "4.9",
+        "l": "Google rating"
+      },
+      {
+        "v": "20+",
+        "l": "Years open"
+      }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "One tooth to full jaw",
+        "vis": {
+          "type": "arch",
+          "active": "upper",
+          "up": [
+            0,
+            3,
+            5,
+            8,
+            10,
+            13
+          ],
+          "low": []
+        },
+        "title": "Upper jaw package",
+        "pre": "Starting from",
+        "price": "£6,485",
+        "bullets": [
+          "6 implants in the upper jaw",
+          "Fixed temporary teeth within 24 hours",
+          "Final fixed teeth included",
+          "Free expert phone support"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "In-clinic, one visit",
+        "vis": {
+          "type": "shade"
+        },
+        "title": "Professional whitening",
+        "pre": "From",
+        "price": "£295",
+        "bullets": [
+          "Up to 8 shades brighter",
+          "Single 60-minute visit",
+          "Custom take-home top-up trays"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Clear aligners",
+        "sub": "Invisible straightening",
+        "vis": {
+          "type": "arch",
+          "active": "both",
+          "up": [],
+          "low": [],
+          "tray": true
+        },
+        "title": "Clear aligner treatment",
+        "pre": "Usually between",
+        "price": "£2,100–£3,600",
+        "bullets": [
+          "Digital 3D smile preview",
+          "Aligners changed every 2 weeks",
+          "Retainers included"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Check-up & hygiene",
+        "sub": "Keep it healthy",
+        "vis": {
+          "type": "tooth"
+        },
+        "title": "New patient check-up",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": [
+          "Full exam and digital X-rays",
+          "Scale and polish",
+          "Clear written treatment plan"
+        ],
+        "cta": "Book a check-up"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our dental experts",
+    "members": [
+      {
+        "name": "Dr. Amelia Hart",
+        "role": "Principal dentist",
+        "years": "18 years of experience",
+        "photo": "img/team1.jpg",
+        "pos": "52% 13%",
+        "zoom": [
+          2.3,
+          52,
+          40
+        ]
+      },
+      {
+        "name": "Dr. Rohan Mehta",
+        "role": "Implant specialist",
+        "years": "14 years of experience",
+        "photo": "img/team2.jpg",
+        "pos": "58% 30%"
+      },
+      {
+        "name": "Dr. Sofia Lindqvist",
+        "role": "Orthodontist",
+        "years": "11 years of experience",
+        "photo": "img/team3.jpg",
+        "pos": "50% 16%",
+        "zoom": [
+          1.5,
+          55,
+          33
+        ]
+      },
+      {
+        "name": "Daniel Okafor",
+        "role": "Dental hygienist",
+        "years": "9 years of experience",
+        "photo": "img/team4.jpg",
+        "pos": "50% 10%",
+        "zoom": [
+          2.2,
+          50,
+          27
+        ]
+      },
+      {
+        "name": "Dr. Chloe Bennett",
+        "role": "Paediatric dentist",
+        "years": "7 years of experience",
+        "photo": "img/team5.jpg",
+        "pos": "50% 22%"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Brenda K.",
+      "rating": 5,
+      "src": "Google review",
+      "quote": "The best *dental experience* I’ve ever had. The team was so professional, they explained *everything* and made me feel completely comfortable."
+    },
+    {
+      "name": "Marcus T.",
+      "rating": 5,
+      "src": "Google review",
+      "quote": "I was nervous about my implants, but from the first call to the *final fitting* everything was calm, clear and *pain-free*."
+    },
+    {
+      "name": "Priya S.",
+      "rating": 5,
+      "src": "Google review",
+      "quote": "Booked an emergency slot in the morning and was *seen by lunchtime*. Kind, quick and *genuinely caring* staff."
+    }
+  ],
+  "locations": [
+    {
+      "city": "Manchester",
+      "addr": "41 Deansgate, Manchester M3 2AY",
+      "hours": "Mon–Fri 8:00–18:00",
+      "image": "img/loc1.jpg"
+    },
+    {
+      "city": "Salford",
+      "addr": "12 The Quays, Salford M50 3SQ",
+      "hours": "Mon–Sat 9:00–17:00",
+      "image": "img/loc2.jpg"
+    },
+    {
+      "city": "Stockport",
+      "addr": "7 Merseyway, Stockport SK1 1PQ",
+      "hours": "Tue–Sat 9:00–17:00",
+      "image": "img/loc3.jpg"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": [
+      "Facebook",
+      "Instagram"
+    ],
+    "consult": [
+      "Online",
+      "In-person"
+    ],
+    "terms": true
+  }
+}

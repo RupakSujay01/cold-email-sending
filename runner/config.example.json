@@ -1,0 +1,17 @@
+{
+  "webAppUrl": "PASTE the Apps Script Web app URL (ends with /exec)",
+  "token": "PASTE the secret token shown by the sheet menu",
+  "sheetName": "OPTIONAL default tab (loose name is fine, e.g. ocala). Normally leave this line out and use --sheet instead.",
+  "claudeCommand": "claude",
+  "pagesRepoPath": "C:\\Users\\YOU\\dental-previews",
+  "pagesBaseUrl": "https://YOURNAME.github.io/dental-previews",
+  "pollSeconds": 60,
+  "claudeTimeoutMinutes": 25,
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "user": "connect@rithera.in",
+    "pass": "PASTE the 16-character app password",
+    "dailyCap": 25
+  }
+}

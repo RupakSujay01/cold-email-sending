@@ -1,0 +1,11 @@
+{
+  "clinic": "Forest Crossing Family Dental",
+  "city": "Myrtle Beach",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that the staff took a lot of time with them and made them feel at ease, and another said your front desk is warm and scheduling is always hassle-free.",
+  "evidence": "Website testimonials, https://www.forestcrossingfamilydental.com/testimonials.html: \"Everyone definitely made me feel at ease and they took a lot of time with me.\" and \"The front desk is warm, welcoming, and incredibly organized – scheduling appointments is always hassle-free.\"",
+  "siteNote": "On a phone, your home page shows a short text version, so those lovely patient testimonials and office details are easy to miss.",
+  "siteEvidence": "390px screenshots of https://www.forestcrossingfamilydental.com/ (clinics/forest-crossing-family-dental/site-check/phone-1.png, phone-2.png): welcome text, a 'Visit the full site' button, map, contact info and hours; no testimonials or photos shown. Testimonials exist on the desktop home page and /testimonials.html.",
+  "toEmail": "businessofficefcfd14@gmail.com",
+  "toEmailEvidence": "https://www.forestcrossingfamilydental.com/ footer and /contact-us.html: link mailto:businessofficefcfd14@gmail.com (\"Send us a Message\")"
+}

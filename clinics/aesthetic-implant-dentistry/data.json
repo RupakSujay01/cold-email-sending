@@ -1,0 +1,118 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Aesthetic & Implant Dentistry",
+    "logo": "Aesthetic & Implant Dentistry",
+    "logoImg": "img/logo.jpg",
+    "logoKind": "full",
+    "city": "Clearwater",
+    "phone": "(727) 754-5605",
+    "email": "",
+    "hours": "Open late · 24/7 weekend emergency care",
+    "rating": 4.5,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Services", "Doctor", "Locations", "Book"],
+  "hero": {
+    "lines": ["Implants", "and smile", "dentistry"],
+    "sub": "Clearwater & Lakeland, FL",
+    "cta": "Book appointment",
+    "image": "img/s561.jpg",
+    "pos": "70% 40%"
+  },
+  "services": [
+    { "title": "Dental implants", "desc": "A foundation for replacement teeth that look, feel and function like natural teeth.", "color": "accent" },
+    { "title": "Crowns and veneers", "desc": "Dentistry that is undetectable, including same-day porcelain crowns.", "color": "white" },
+    { "title": "Biological dentistry", "desc": "Laser, ozone and PRF care that considers the mouth-body connection.", "color": "lilac" },
+    { "title": "Emergency care", "desc": "Open late hours and 24/7 on weekends for walk-in appointments.", "color": "green" }
+  ],
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Titanium or zirconia",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": [
+          "Metal-free zirconia option",
+          "Single stage implants",
+          "Preserves your facial contours"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Porcelain veneers",
+        "sub": "Natural-looking smile",
+        "vis": { "type": "shade" },
+        "title": "Porcelain veneers",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": [
+          "Fix chips, cracks and small gaps",
+          "Improve tooth colour and brightness",
+          "Designed case by case"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "Custom take-home trays",
+        "vis": { "type": "shade" },
+        "title": "Professional whitening",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": [
+          "Corrects brown and yellow staining",
+          "Custom bleach splints",
+          "Works on people of any age"
+        ],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Invisalign",
+        "sub": "Clear removable aligners",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Invisalign clear braces",
+        "pre": "",
+        "price": "",
+        "np": "Free consultation",
+        "bullets": [
+          "No metal wires or brackets",
+          "Removable for eating and brushing",
+          "For teens and adults"
+        ],
+        "cta": "Ask about this option"
+      }
+    ]
+  },
+  "locations": [
+    {
+      "city": "Clearwater",
+      "addr": "294 Windward Passage, Clearwater, FL 33767",
+      "hours": "Tel (727) 754-5605",
+      "image": "img/s562.jpg",
+      "pos": "60% 40%"
+    },
+    {
+      "city": "Lakeland",
+      "addr": "930 Marcum Road, Lakeland, FL 33809",
+      "hours": "Tel (863) 859-7630",
+      "image": "img/s563.jpg",
+      "pos": "60% 40%"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": [],
+    "consult": [],
+    "terms": false
+  }
+}

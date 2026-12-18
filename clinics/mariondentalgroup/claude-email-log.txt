@@ -1,0 +1,7 @@
+I wrote `clinics/mariondentalgroup/email.json`, but I couldn't check the live site, so some of it is unconfirmed. Every fetch of mariondentalgroup.com failed (SSL error, then a Cloudflare DNS error).
+
+- **Observation:** I found no usable reviews. The observation uses facts from the earlier `QA.md`: serving Ocala and Lady Lake since 1978, 100+ combined years of experience, and two offices.
+- **Site note:** I left out `siteNote` and `siteEvidence`, because I couldn't load the site or take the phone screenshots. The row will become needs_info.
+- **Email address:** `mdgocala@gmail.com`, taken from `QA.md` and `data.json`, which say the site header shows it. I couldn't re-copy the exact text from the page, and the evidence field says so.
+
+DONE

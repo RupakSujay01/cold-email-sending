@@ -1,0 +1,7 @@
+# Dental Homepage Template FINAL v1.0 - integrity lock (do not edit)
+# SHELL = template/index.html with ONLY the <script id="clinic-data"> contents replaced by @@CLINIC_DATA@@
+# Every clinic page must have exactly this SHELL hash. Anything else = template was modified = STOP.
+SHELL_SHA256=13853091a0faa439fb915681cd2b03f16c4105440b60932134c499ce540cfdce
+DEMO_FULL_FILE_SHA256=0b7c6572cd6580d7055c470d72f78b8ec96668ac81b3bde8abe2fdd45bcfc75f
+FROZEN_ON=2026-12-11
+SOURCE_ARTIFACT=57552183-71b6-4668-b904-e8481a2fb530 version 1796989481-0bad

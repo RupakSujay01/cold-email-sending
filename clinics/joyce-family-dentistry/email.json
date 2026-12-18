@@ -1,0 +1,11 @@
+{
+  "clinic": "Joyce Family Dentistry",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that your team takes their time to explain things and makes sure everything is perfect, and that their new crowns turned out beautiful.",
+  "evidence": "Google review (via https://reviews.birdeye.com/jackson-joyce-family-dntstry-146439812206072, saved in clinics/joyce-family-dentistry/review-sources.txt): \"they take their time to explain things and make sure everything is perfect . Just received my two crowns and they are beautiful .\"",
+  "siteNote": "Your office hours are only on the Contact page, so someone checking your home page on a phone has to go looking for when you're open.",
+  "siteEvidence": "At 390px phone width the home page (https://jjdentistry.com/) shows no hours in the text or screenshots; 'Monday – Friday 7:50 a.m. to 5 p.m.' appears only on https://jjdentistry.com/contact-us/.",
+  "toEmail": "appointments@jjdentistry.com",
+  "toEmailEvidence": "https://jjdentistry.com/contact-us/ - \"appointments@jjdentistry.com\" listed under Call or Fax (also a mailto link in the home page footer)"
+}

@@ -1,0 +1,78 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Pediatric Dentistry of Lakeland",
+    "logo": "Pediatric Dentistry of Lakeland",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Lakeland",
+    "phone": "(863) 640-2150",
+    "email": "",
+    "hours": "Mon–Thu 7:45 a.m.–5:00 p.m. · Fri 9:00 a.m.–1:00 p.m.",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "About us", "Services", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Gentle", "dental care", "for kids"],
+    "sub": "Children-only dental care in Lakeland",
+    "cta": "Book appointment",
+    "image": "img/tour14.jpg",
+    "pos": "50% 55%"
+  },
+  "services": [
+    { "title": "Child check-ups", "desc": "Exam, cleaning, polish and fluoride, explained in words kids understand.", "color": "accent" },
+    { "title": "Dental sealants", "desc": "A fast, comfortable coating that fills tooth grooves to help stop cavities.", "color": "white" },
+    { "title": "Custom mouthguards", "desc": "Soft, custom-fitted guards to protect teeth, lips and cheeks in sports.", "color": "lilac" },
+    { "title": "Dental injury care", "desc": "Care for dental trauma, like a knocked-out tooth, for patients of record.", "color": "green" }
+  ],
+  "reviews": [
+    {
+      "name": "Dakota H.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "I love the fact that someone comes out to the waiting room to *discuss* what treatment there are doing on my son that day and if we had any concerns!"
+    },
+    {
+      "name": "Bryce T.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "They *explained every part* of the cleaning process with my son prior to each part making him feel comfortable. He loves coming to the dentist!"
+    },
+    {
+      "name": "Charles S.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "Everyone we encountered was friendly and Dr. Patel did a great job of *interacting* with our 21-month old son in a fun and positive way."
+    },
+    {
+      "name": "Paisley B.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "Stacey was very kind and made my daughter *feel comfortable* during her recent procedure."
+    }
+  ],
+  "locations": [
+    {
+      "city": "Lakeland North",
+      "addr": "5710 Hwy 98 N, Lakeland, FL 33809",
+      "hours": "Mon–Thu 7:45 a.m.–5:00 p.m. · Fri 9–1",
+      "image": "img/tour89.jpg",
+      "pos": "50% 50%"
+    },
+    {
+      "city": "Lakeland South",
+      "addr": "5110 South Lakeland Drive, Lakeland, FL 33813",
+      "hours": "Mon–Thu 7:45 a.m.–5:00 p.m. · Fri 9–1",
+      "image": "img/tour16.jpg",
+      "pos": "50% 50%"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook"],
+    "consult": [],
+    "terms": false
+  }
+}

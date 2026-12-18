@@ -1,0 +1,2 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+I've read the project instructions, but there's no task in your message yet. Which clinic should I work on? If it's a new one, send me the clinic name and its website or Google Maps link. If it's an existing one, send the folder name under `clinics/`.

@@ -1,0 +1,8 @@
+# Dental Homepage Template FINAL v1.1 - integrity lock (FROZEN 2026-12-11, do not edit)
+# SHELL = template/index.html with ONLY the <script id="clinic-data"> contents replaced by @@CLINIC_DATA@@
+# Every clinic page must have exactly this SHELL hash. Anything else = template was modified = STOP.
+SHELL_SHA256=d087410237a2fe7ab2158978bc4f5acfc483e2c6dfa8a304f603e9f3f901fde5
+VERSION=1.1
+FROZEN_ON=2026-12-11
+CHANGES_FROM_1.0=optional logo image (mark|full); single-location Visit us 3-column layout (photo + small map + Open in Maps); fix: omitting About/Selector no longer crashes; fix: footer copyright line now reveals. Pages without the new optional fields are pixel-identical to v1.0.
+v1.0 archived untouched in template-v1.0/

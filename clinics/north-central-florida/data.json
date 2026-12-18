@@ -1,0 +1,63 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "North Central Florida Endodontics",
+    "logo": "NCF Endodontics",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Ocala & Gainesville",
+    "phone": "(352) 629-5898",
+    "email": "info@ncfendodontics.com",
+    "hours": "",
+    "rating": 4.9,
+    "reviewCount": 162
+  },
+  "nav": ["Home", "Doctors", "Services", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Root canal", "specialists", "in Florida"],
+    "sub": "Endodontic care in Ocala and Gainesville",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "40% 35%"
+  },
+  "services": [
+    { "title": "Root canal therapy", "desc": "Root canal care from endodontists at our Ocala and Gainesville offices.", "color": "accent" },
+    { "title": "GentleWave", "desc": "We are certified in the GentleWave Procedure, which cleans inside the tooth.", "color": "white" },
+    { "title": "CBCT imaging", "desc": "Last-generation CBCT helps our endodontists perform reliable procedures.", "color": "lilac" },
+    { "title": "Microscope care", "desc": "Top-of-the-line, last-generation microscopes support our treatment.", "color": "green" }
+  ],
+  "about": {
+    "title": "Care in four languages",
+    "stats": [
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "4", "l": "Languages spoken" },
+      { "v": "2", "l": "Office locations" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "team": {
+    "title": "Meet our doctors",
+    "members": [
+      { "name": "Dr. Marianella Natera", "role": "Endodontist, both offices", "years": "DMD, MDS", "photo": "img/natera.jpg", "pos": "50% 30%", "zoom": [1.7, 52, 40] },
+      { "name": "Dr. Fernando Marques", "role": "Endodontist, Gainesville", "years": "DDS, MS, PhD", "photo": "img/marques.jpg", "pos": "50% 30%" },
+      { "name": "Dr. Rancel Sanchez", "role": "Endodontist, Ocala", "years": "DMD, MS", "photo": "img/sanchez.jpg", "pos": "50% 20%" }
+    ]
+  },
+  "reviews": [
+    { "name": "Emiliana Nguyen", "rating": 5, "src": "Google review", "quote": "Extremely *patient and caring* team at the Ocala office." },
+    { "name": "Jessica Torres", "rating": 5, "src": "Google review", "quote": "DR. Natera and her staff are *amazing*." },
+    { "name": "Sheri Westman", "rating": 5, "src": "Google review", "quote": "*Very pleased* with my visit to this Endodontist." },
+    { "name": "Dennis Hayes", "rating": 5, "src": "Google review", "quote": "Love them. *Caring and compassionate*" }
+  ],
+  "locations": [
+    { "city": "Ocala", "addr": "48 SE 16th Avenue, Ocala, FL 34471", "hours": "(352) 629-5898", "image": "img/loc-ocala.jpg" },
+    { "city": "Gainesville", "addr": "4881 NW 8th Ave. Suite 3, Gainesville, FL 32605", "hours": "(352) 375-7776", "image": "img/loc-gainesville.jpg" }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": [],
+    "consult": [],
+    "terms": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "clinic": "Dunes Dental Services",
+  "city": "Surfside Beach",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that she had a fear of needles her whole life, and that Dr. Alina knew exactly what to do. That kind of reassurance is what makes people stay for years.",
+  "evidence": "Google review shown on https://www.dunesdentalservices.com/testimonials/ : \"I had a fear of needles my whole life and Dr.Alina KNOWS what to do.\"",
+  "siteNote": "Your Contact page lists your address and phone clearly, and adding your office hours there would make planning a visit even easier.",
+  "siteEvidence": "https://www.dunesdentalservices.com/contact-us/ shows address, Tel and email but no opening hours; home page and 390px phone screenshots (site-check/phone-1.png to phone-3.png) show no hours either.",
+  "toEmail": "Office@DunesDentalServices.com",
+  "toEmailEvidence": "https://www.dunesdentalservices.com/contact-us/ : \"Tel: 843-215-2140 Office@DunesDentalServices.com\""
+}

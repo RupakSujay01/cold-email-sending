@@ -1,0 +1,121 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Allin Family Dentistry",
+    "logo": "Allin",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Ocala",
+    "phone": "(352) 789-6968",
+    "email": "office@allinfamilydentistry.com",
+    "hours": "Mon–Fri 8:00 am–4:00 pm",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Doctors", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Gentle", "family", "dentistry"],
+    "sub": "Personalized, one-on-one care in Ocala",
+    "cta": "Book appointment",
+    "image": "img/tour2.webp",
+    "pos": "60% 50%"
+  },
+  "services": [
+    { "title": "Family dentistry", "desc": "Dental care for children, teens, adults and seniors in one convenient place.", "color": "accent" },
+    { "title": "Dental implants", "desc": "Single implants, implant bridges and All-on-4 to replace missing teeth.", "color": "white" },
+    { "title": "Cosmetic dentistry", "desc": "Whitening, veneers, bonding and Invisalign® clear aligners.", "color": "lilac" },
+    { "title": "Sedation dentistry", "desc": "Nitrous oxide, oral and IV sedation to help you relax during treatment.", "color": "green" }
+  ],
+  "about": {
+    "title": "Gentle, one-on-one care",
+    "stats": [
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "3", "l": "Dentists" },
+      { "v": "5", "l": "Days open a week" }
+    ],
+    "image": "img/tour3.webp"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "One tooth or several",
+        "vis": { "type": "arch", "active": "upper", "up": [0, 3, 5, 8, 10, 13], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Single tooth implants", "Implant-supported bridges", "All-on-4 full-arch option", "Sedation options available"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "In-office or at home",
+        "vis": { "type": "shade" },
+        "title": "Teeth whitening",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["In-office whitening in one visit", "Custom take-home whitening kits", "Lightens teeth by several shades"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Invisalign",
+        "sub": "Clear aligners",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Invisalign® clear aligners",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Custom-made, removable aligners", "No traditional metal braces", "Most cases take 12 to 18 months"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Dental cleanings",
+        "sub": "Keep it healthy",
+        "vis": { "type": "tooth" },
+        "title": "Dental cleaning and exam",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Plaque and tartar removal", "Polishing and flossing", "Cavity and gum disease checks"],
+        "cta": "Book a cleaning"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our dental experts",
+    "members": [
+      { "name": "Dr. Sajana Allin", "role": "General dentist", "years": "UF dental graduate", "photo": "img/team-sajana.webp", "pos": "42% 30%" },
+      { "name": "Dr. Naveen Allin", "role": "General dentist", "years": "UF dental graduate", "photo": "img/team-naveen.webp", "pos": "50% 30%" },
+      { "name": "Dr. Rebekah Mondry", "role": "General dentist", "years": "UF dental graduate", "photo": "img/team-rebekah.webp", "pos": "50% 30%" }
+    ]
+  },
+  "reviews": [
+    { "name": "Dee S.", "rating": 5, "src": "Google review", "quote": "I have severe anxiety, especially with dentists. They were so *incredibly nice* and helpful. They worked with my anxiety and that's a *huge plus* for me." },
+    { "name": "Tara M.", "rating": 5, "src": "Google review", "quote": "I was impressed with how *efficient and friendly* everyone was. Everything was *clearly explained* and a plan for treatment established." },
+    { "name": "Melissa T.", "rating": 5, "src": "Google review", "quote": "Just had an emergency visit and can't thank the office enough for getting me in. Dr Mondry was amazing and put me *at ease* almost instantly." },
+    { "name": "Edward P.", "rating": 5, "src": "Google review", "quote": "Very friendly and very professional. First dentist in Florida in my 10 years here that actually shook my hand and talked to me *face to face*." }
+  ],
+  "locations": [
+    {
+      "city": "Ocala",
+      "addr": "1325 NE 42nd St, Ocala, FL 34479",
+      "hours": "Mon–Fri 8:00 am–4:00 pm",
+      "image": "img/tour8.webp",
+      "pos": "50% 50%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 45%",
+      "mapUrl": "https://www.google.com/maps/place/Allin+Family+Dentistry/@29.230876,-82.1211335,15z/data=!4m6!3m5!1s0x88e62c8740026ecd:0xe62c96037385b5c7!8m2!3d29.230876!4d-82.1211335!16s%2Fg%2F1ptw6lthr"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook"],
+    "consult": [],
+    "terms": true
+  }
+}

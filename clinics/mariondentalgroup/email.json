@@ -1,0 +1,9 @@
+{
+  "clinic": "Marion Dental Group",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "Your practice has served Ocala and Lady Lake families since 1978, and your doctors have over 100 combined years of experience across two offices. That kind of track record is rare.",
+  "evidence": "No readable reviews were found. Facts from the clinic's own pages as recorded in clinics/mariondentalgroup/QA.md: 'since 1978' (https://mariondentalgroup.com/), '100+ combined years' (/ocala-lady-lake-dentists/ and /about-2/), 2 offices (/contacts/). The live site could not be re-loaded during this run (SSL/DNS error).",
+  "toEmail": "mdgocala@gmail.com",
+  "toEmailEvidence": "https://mariondentalgroup.com/ - header email mdgocala@gmail.com, as recorded in clinics/mariondentalgroup/QA.md and data.json (site could not be re-loaded in this run to re-copy the exact text)"
+}

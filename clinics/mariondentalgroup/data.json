@@ -1,0 +1,109 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Marion Dental Group",
+    "logo": "Marion Dental",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Ocala",
+    "phone": "(352) 687-2354",
+    "email": "mdgocala@gmail.com",
+    "hours": "",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Doctors", "Services", "About us", "Book"],
+  "hero": {
+    "lines": ["Family", "dental care", "since 1978"],
+    "sub": "Ocala and Lady Lake, Florida",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "62% 30%"
+  },
+  "services": [
+    { "title": "Family dentistry", "desc": "Patient, caring doctors who help your whole family keep a healthy smile.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "Treatment planned from a cosmetic as well as a scientific approach.", "color": "white" },
+    { "title": "Dental implants", "desc": "Solutions for replacing one or more missing teeth.", "color": "lilac" },
+    { "title": "Dental hygiene", "desc": "Preventive care, exams with digital X-rays and oral cancer screenings.", "color": "green" }
+  ],
+  "about": {
+    "title": "Family care since 1978",
+    "stats": [
+      { "v": "1978", "l": "Serving since" },
+      { "v": "100+", "l": "Years combined experience" },
+      { "v": "2", "l": "Offices" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what it involves.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "upper", "up": [3, 10], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Replace one, a few or all teeth", "Titanium anchor placed in the bone", "Topped with a porcelain crown"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "In-office or take-home",
+        "vis": { "type": "shade" },
+        "title": "Teeth whitening",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["In-office whitening by our doctors", "Custom take-home whitening kit", "In-office: as little as one hour"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Porcelain veneers",
+        "sub": "Chips, gaps and stains",
+        "vis": { "type": "shade" },
+        "title": "Porcelain veneers",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Can cover chips or cracks", "Can close spaces or gaps", "Can mask discoloration or staining"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Clear aligners",
+        "sub": "No metal brackets",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Clear Correct™ aligners",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Clear, removable plastic aligners", "Computer-generated series", "Remove to eat, drink and brush"],
+        "cta": "Ask about this option"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our dental experts",
+    "members": [
+      { "name": "Dr. Thomas K. Bailey", "role": "Dentist, DMD", "years": "UF dental graduate", "photo": "img/bailey.png", "pos": "50% 20%" },
+      { "name": "Dr. James E. Edwards", "role": "Dentist, DDS", "years": "IU dental graduate", "photo": "img/edwards.png", "pos": "50% 25%" },
+      { "name": "Dr. Kevin B. Wallace", "role": "Dentist, DMD", "years": "20+ years experience", "photo": "img/wallace.png", "pos": "50% 20%" },
+      { "name": "Dr. Joseph Sorrentino", "role": "Dentist, DMD", "years": "UF dental graduate", "photo": "img/sorrentino.png", "pos": "50% 20%" },
+      { "name": "Dr. Morgan M. Kubis", "role": "Dentist, DMD", "years": "UF dental graduate", "photo": "img/kubis.png", "pos": "50% 20%" }
+    ]
+  },
+  "locations": [
+    { "city": "Ocala", "addr": "9277 SE Maricamp Rd, Ocala, FL 34472", "hours": "Phone (352) 687-2354", "image": "img/ocala.jpg", "pos": "92% 50%" },
+    { "city": "Lady Lake", "addr": "13700 N US Hwy 441, Lady Lake, FL 32159", "hours": "Phone (352) 259-0822", "image": "img/ladylake.jpg", "pos": "65% 50%" }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook"],
+    "consult": [],
+    "terms": true
+  }
+}

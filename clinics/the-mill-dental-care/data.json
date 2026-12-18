@@ -1,0 +1,87 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "The Mill Dental Care",
+    "logo": "The Mill",
+    "city": "Myrtle Beach",
+    "phone": "(843) 233-9093",
+    "email": "",
+    "hours": "Mon–Fri 8:00 AM–5:00 PM",
+    "rating": 4.7,
+    "reviewCount": 876
+  },
+  "nav": ["Home", "Doctors", "Services", "What to expect", "Book"],
+  "hero": {
+    "lines": ["Trusted", "dental care", "Myrtle Beach"],
+    "sub": "Personalized care for the smile you want",
+    "cta": "Schedule with us",
+    "image": "img/hero.jpg",
+    "pos": "50% 40%"
+  },
+  "services": [
+    { "title": "Restorative dentistry", "desc": "Dentures, bridges and root canal therapy to repair and restore your smile.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "Smile makeovers, tooth bonding and dental veneers.", "color": "white" },
+    { "title": "Dental implants", "desc": "Single tooth implants and implant-supported dentures.", "color": "lilac" },
+    { "title": "Emergency dentistry", "desc": "Care to relieve pain, treat urgent issues and protect your smile.", "color": "green" }
+  ],
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is covered.",
+    "tabs": [
+      {
+        "label": "Dental implants", "sub": "Single tooth to dentures",
+        "vis": { "type": "arch", "active": "upper", "up": [0, 3, 5, 8, 10, 13], "low": [] },
+        "title": "Dental implants", "pre": "", "price": "", "np": "Call for today's special",
+        "bullets": ["Single tooth individual implants", "Implant-supported dentures", "Renew your smile"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Dental veneers", "sub": "Cosmetic smile care",
+        "vis": { "type": "shade" },
+        "title": "Cosmetic dentistry", "pre": "", "price": "", "np": "Call for today's special",
+        "bullets": ["Dental veneers", "Tooth bonding", "Smile makeovers"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Invisalign", "sub": "Clear aligner treatment",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [], "tray": true },
+        "title": "Invisalign clear aligners", "pre": "", "price": "", "np": "Call for today's special",
+        "bullets": ["Invisalign clear aligner treatment", "Part of restorative care", "Ask the team if it suits you"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Cleanings & exams", "sub": "Preventative care",
+        "vis": { "type": "tooth" },
+        "title": "Preventative oral health", "pre": "", "price": "", "np": "Call for today's special",
+        "bullets": ["Dental cleanings and exams", "Dental sealants", "Custom mouth guards"],
+        "cta": "Book a check-up"
+      }
+    ]
+  },
+  "team": {
+    "title": "Our dental experts",
+    "members": [
+      { "name": "Dr. Liena D Abreus", "role": "Dentist, DDS", "years": "Speaks Spanish and English","photo": "img/team1.jpg", "pos": "50% 30%" },
+      { "name": "Dr. James R Robinson", "role": "Dentist, DMD", "years": "Comfort-focused care","photo": "img/team2.png", "pos": "50% 30%" }
+    ]
+  },
+  "locations": [
+    {
+      "city": "Myrtle Beach",
+      "addr": "148 Sapwood Rd, Ste 103, Myrtle Beach, SC 29579",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "image": "img/hero.jpg",
+      "pos": "50% 45%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://maps.google.com/maps?cid=18228582677539716302"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "Instagram"],
+    "consult": [],
+    "terms": true
+  }
+}

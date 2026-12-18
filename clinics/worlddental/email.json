@@ -1,0 +1,9 @@
+{
+  "clinic": "World Dental",
+  "city": "Ocala",
+  "hasWebsite": true,
+  "observation": "One of your patients wrote that your team made them feel right at home and were very good at explaining the treatment plan.",
+  "evidence": "denteldoc listing (https://www.denteldoc.com/location/?id=13176): \"They made me feel right at home and they were very good at explaining my treatment plan.\"",
+  "toEmail": "worlddental200@gmail.com",
+  "toEmailEvidence": "Clinic's Facebook page https://www.facebook.com/p/World-Dental-100063745112778 and Nextdoor listing show the email worlddental200@gmail.com (clinic site is behind a Cloudflare check; recorded in QA.md)"
+}

@@ -1,0 +1,133 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Carolina Periodontics and Dental Implants",
+    "logo": "CP&DI",
+    "logoImg": "img/logo.png.jpg",
+    "logoKind": "full",
+    "city": "Spartanburg",
+    "phone": "864-586-5004",
+    "email": "frontdesk@carolinaperioandimplants.com",
+    "hours": "Alternating Mon–Thu / Tue–Fri weeks",
+    "rating": 5.0,
+    "reviewCount": 263
+  },
+  "nav": ["Home", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Gentle gum", "& implant", "care"],
+    "sub": "Periodontist in Spartanburg, SC",
+    "cta": "Book appointment",
+    "image": "img/a2.jpg.jpg",
+    "pos": "50% 50%"
+  },
+  "services": [
+    { "title": "Periodontal treatment", "desc": "Care for gum disease, from gingivitis to periodontitis.", "color": "accent" },
+    { "title": "Implant treatment", "desc": "A titanium post placed in the jaw to hold a replacement tooth.", "color": "white" },
+    { "title": "Gum recession", "desc": "Root coverage procedures for gums that have receded.", "color": "lilac" },
+    { "title": "IV sedation", "desc": "Added comfort for anxious patients or long procedures.", "color": "green" }
+  ],
+  "about": {
+    "title": "Spartanburg periodontist",
+    "stats": [
+      { "v": "5.0", "l": "Google rating" },
+      { "v": "263", "l": "Google reviews" },
+      { "v": "6", "l": "Treatment areas" }
+    ],
+    "image": "img/a5.jpg.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Gum disease",
+        "sub": "Periodontal treatment",
+        "vis": { "type": "tooth" },
+        "title": "Periodontal treatment",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": ["Care for gingivitis and periodontitis", "Treatment of infected gum pockets", "Plan unique to your needs"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Dental implants",
+        "sub": "Replace a missing tooth",
+        "vis": { "type": "arch", "active": "both", "up": [], "low": [] },
+        "title": "Implant treatment",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": ["Titanium post placed in the jawbone", "Looks and feels like natural teeth", "Planned with your general dentist"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Gum recession",
+        "sub": "Root coverage",
+        "vis": { "type": "tooth" },
+        "title": "Gum recession treatment",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": ["Covers exposed tooth roots", "Helps protect roots from decay", "Can make implants look natural"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "IV sedation",
+        "sub": "For anxious patients",
+        "vis": { "type": "tooth" },
+        "title": "IV sedation",
+        "pre": "",
+        "price": "",
+        "np": "Call for today's special",
+        "bullets": ["For anxiety or long procedures", "Board Certified Dental Anesthesiologist", "Used for all IV sedation cases"],
+        "cta": "Ask about this option"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "C.B.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "Dr. Baxter calmed me, explained my options, and did not pressure me in any way. She was very *gentle*, very observant of my reactions and any indication of distress or pain."
+    },
+    {
+      "name": "S.F.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "She *answered all my questions*, more importantly, she provided *gentle cleanings* and any other care needed."
+    },
+    {
+      "name": "L.A.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "You *worked around my travel schedule* and provided incredible care in doing my implant."
+    },
+    {
+      "name": "K.Q.",
+      "rating": 5,
+      "src": "Patient review",
+      "quote": "Dr. Baxter took out five teeth, did bone graft and implants. She did a *perfect job*, no bleeding or pain."
+    }
+  ],
+  "locations": [
+    {
+      "city": "Spartanburg",
+      "addr": "233 East Blackstock Road #D, Spartanburg, SC 29301",
+      "hours": "Alternating Mon–Thu / Tue–Fri weeks",
+      "image": "img/a3.jpg.jpg",
+      "pos": "50% 40%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Carolina+Periodontics+and+Dental+Implants/@34.9256642,-81.9869162,17z/data=!3m1!4b1!4m6!3m5!1s0x88579d4b98b03441:0xd5de97a048d09bd4!8m2!3d34.9256642!4d-81.9869162"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "Instagram"],
+    "consult": [],
+    "terms": false
+  }
+}

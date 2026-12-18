@@ -1,0 +1,17 @@
+{
+  "webAppUrl": "https://script.google.com/macros/s/AKfycbxY8_oVJjpJjynhWbSfbPhky6jOTqXqVeB8LvJAnQBsx8e5hZ24pUzq3h-iqYiR2_526w/exec",
+  "token": "9b15861c9cd240049940635681d6142d6167d08d45c644c58de5a876b746fa1f",
+  "claudeCommand": "claude",
+  "pagesRepoPath": "C:\\dental-previews",
+  "pagesBaseUrl": "https://rupaksujay01.github.io/dental-previews",
+  "pollSeconds": 60,
+  "claudeTimeoutMinutes": 25,
+  "smtp": {
+  "host": "smtp.gmail.com",
+  "port": 465,
+  "user": "connect@rithera.in",
+  "pass": "jaue eckx inxh ryra",
+  "fromName": "Rupak Sujay"
+}
+}
+

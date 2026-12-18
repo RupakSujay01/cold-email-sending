@@ -1,0 +1,11 @@
+{
+  "clinic": "Fairway Dental",
+  "city": "Myrtle Beach",
+  "hasWebsite": true,
+  "observation": "Your Google listing shows a 4.9 rating, and your site says patient comfort is Dr. Latham's number one priority, with sedation options like nitrous oxide for anxious patients.",
+  "evidence": "Google Maps listing 'Fairway Dental, 960 Cipriana Dr Unit B6' shows rating 4.9; https://www.fairwaydentalmb.com/sedation.html lists Nitrous oxide and Oral Sedation; home page: 'patient comfort and the most incredible dental experience is their number one priority'. No review text was readable.",
+  "siteNote": "On a phone, your Testimonials page shows the 'Patient Reviews' heading but no reviews appear under it yet.",
+  "siteEvidence": "390px screenshot of https://www.fairwaydentalmb.com/testimonials.html: heading 'Patient Reviews' followed directly by the footer; home page text also has no reviews.",
+  "toEmail": "info@fairwaydentalmb.com",
+  "toEmailEvidence": "https://www.fairwaydentalmb.com/contact.html — 'David Latham, DMD ... (843) 839-9552 info@fairwaydentalmb.com'"
+}

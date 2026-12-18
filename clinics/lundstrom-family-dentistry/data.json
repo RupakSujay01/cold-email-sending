@@ -1,0 +1,48 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Lundstrom Family Dentistry",
+    "logo": "Lundstrom",
+    "city": "Fargo",
+    "phone": "701-235-3803",
+    "email": "lundstromoffice@protonmail.com",
+    "hours": "Mon–Thu, from 7:30am",
+    "rating": 4.7
+  },
+  "nav": ["Home", "Services", "About us", "Visit us", "Book"],
+  "hero": {
+    "lines": ["Family", "dental care", "in Fargo"],
+    "sub": "Gentle care for the entire family",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "60% 40%"
+  },
+  "services": [
+    { "title": "Cosmetic dentistry", "desc": "Enhancing and restoring smiles to their fullest potential.", "color": "accent" },
+    { "title": "Dental implants", "desc": "Part of our restorative dentistry for the whole family.", "color": "white" },
+    { "title": "Same-day CEREC crowns", "desc": "Dental crowns offered as a same-day treatment.", "color": "lilac" },
+    { "title": "Bite adjustments", "desc": "Bite adjustments and custom bite splints for jaw pain.", "color": "green" }
+  ],
+  "about": {
+    "title": "Serving Fargo since 1993",
+    "stats": [
+      { "v": "1993", "l": "Caring for Fargo since" },
+      { "v": "4.7", "l": "Google rating" },
+      { "v": "4", "l": "Days open per week" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "locations": [
+    {
+      "city": "Fargo",
+      "addr": "4110 40th St S, Suite 102, Fargo, ND 58104",
+      "hours": "Mon–Thu, from 7:30am",
+      "image": "img/loc1.jpg",
+      "pos": "50% 50%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lundstrom+Family+Dentistry+4110+40th+St+S+Fargo+ND"
+    }
+  ],
+  "footer": { "heading": "Book appointment today", "button": "Get appointment now", "social": [], "consult": [], "terms": false }
+}

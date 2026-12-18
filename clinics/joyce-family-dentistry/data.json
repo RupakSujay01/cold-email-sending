@@ -1,0 +1,135 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Joyce Family Dentistry",
+    "logo": "Joyce Family Dentistry",
+    "logoImg": "img/logo.jpg",
+    "logoKind": "full",
+    "city": "Ocala",
+    "phone": "352-732-8544",
+    "email": "appointments@jjdentistry.com",
+    "hours": "Mon–Fri 7:50 a.m.–5 p.m.",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Doctors", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Family", "dental care", "in Ocala"],
+    "sub": "Caring for patients of all ages",
+    "cta": "Request appointment",
+    "image": "img/hero.jpg",
+    "pos": "50% 30%"
+  },
+  "services": [
+    { "title": "Cleanings", "desc": "Dental exams, X-rays and home care guidance to help prevent dental disease.", "color": "accent" },
+    { "title": "Cosmetic dentistry", "desc": "Tooth whitening, porcelain veneers, crowns, onlays and fixed bridges.", "color": "white" },
+    { "title": "Restorations", "desc": "Fillings, crowns, implants, dentures and root canal therapy.", "color": "lilac" },
+    { "title": "Gum disease care", "desc": "Diagnosis, treatment and maintenance for periodontal disease.", "color": "green" }
+  ],
+  "about": {
+    "title": "28+ years in Ocala",
+    "stats": [
+      { "v": "28+", "l": "Years, same location" },
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "3", "l": "Dentists" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is included.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "upper", "up": [3, 10], "low": [] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Replace one or more missing teeth", "Can support a bridge or denture", "Natural-looking teeth"],
+        "cta": "Ask about implants"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "At home or in office",
+        "vis": { "type": "shade" },
+        "title": "Tooth whitening",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Zoom2! in-office whitening", "In office takes about an hour", "Home whitening system available"],
+        "cta": "Ask about whitening"
+      },
+      {
+        "label": "Porcelain veneers",
+        "sub": "Reshape your smile",
+        "vis": { "type": "shade" },
+        "title": "Porcelain veneers",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Custom made for shape and color", "Bonded to the front of teeth", "For chipped or stained teeth"],
+        "cta": "Ask about veneers"
+      },
+      {
+        "label": "Exams & cleanings",
+        "sub": "Prevention first",
+        "vis": { "type": "tooth" },
+        "title": "Exam and cleaning",
+        "pre": "",
+        "price": "",
+        "np": "Price after consultation",
+        "bullets": ["Diagnostic X-rays", "Oral cancer screening", "Gum disease evaluation"],
+        "cta": "Book a check-up"
+      }
+    ]
+  },
+  "team": {
+    "title": "Meet the doctors",
+    "members": [
+      { "name": "Dr. Joseph C. Joyce", "role": "General dentist", "years": "UF dental graduate", "photo": "img/dr-joyce.jpg", "pos": "50% 20%" },
+      { "name": "Dr. MaryBeth Norman", "role": "Dentist", "years": "VCU dental graduate", "photo": "img/dr-norman.jpg", "pos": "50% 25%" },
+      { "name": "Dr. Jannie Ho", "role": "Dentist", "years": "UF dental graduate", "photo": "img/dr-ho.jpg", "pos": "50% 25%" }
+    ]
+  },
+  "reviews": [
+    {
+      "name": "Andrea Brueckner",
+      "rating": 5,
+      "src": "Google review",
+      "quote": "I’m a super special case and they *take their time* to explain things and make sure *everything is perfect*"
+    },
+    {
+      "name": "Chris Hahn",
+      "rating": 5,
+      "src": "Google review",
+      "quote": "I have been there 5 times now and *they are the best*. From the support staff to the Doc. *Everyone is top notch* and are great at their job and take it seriously."
+    },
+    {
+      "name": "Ryan Kelley",
+      "rating": 5,
+      "src": "Google review",
+      "quote": "They are *exceptionally great* at what they do and I would *recommend this place* to anyone!"
+    }
+  ],
+  "locations": [
+    {
+      "city": "Ocala",
+      "addr": "1910 SE 18th Ave., Ocala, FL 34471",
+      "hours": "Mon–Fri 7:50 a.m.–5 p.m.",
+      "image": "img/location.jpg",
+      "pos": "55% 60%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Joyce+Family+Dentistry/@29.1663463,-82.1143178,17z/data=!3m1!4b1!4m6!3m5!1s0x88e7d3430967d847:0x4d4e57a242a16d37!8m2!3d29.1663463!4d-82.1143178"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook", "YouTube"],
+    "consult": [],
+    "terms": false
+  }
+}

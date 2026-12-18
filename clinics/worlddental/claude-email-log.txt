@@ -1,0 +1,7 @@
+Wrote `clinics/worlddental/email.json`. I left out `siteNote` and `siteEvidence` on purpose, so this row will come out as needs_info.
+
+- **Website:** `worlddental200.com` only showed a Cloudflare bot check, to `fetchpage.js` and to `siteshot.js`. I couldn't see any of their site, so I had no gentle point I could verify.
+- **Observation:** it uses a patient review from the denteldoc listing, with no name: "They made me feel right at home and they were very good at explaining my treatment plan." I rewrote it to start "One of your patients wrote…".
+- **Email:** `worlddental200@gmail.com`. I did not see it on a live page myself. It comes from `QA.md`, which records it from the clinic's Facebook page and Nextdoor, so the evidence field cites those, not a page on their own site. Check it before you send.
+
+DONE

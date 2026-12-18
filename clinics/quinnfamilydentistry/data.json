@@ -1,0 +1,122 @@
+{
+  "theme": { "navy": "#0E1B3D", "brand": "#2A55E5", "accent": "#8FB0F7" },
+  "clinic": {
+    "name": "Dr. Quinn Family Dentistry",
+    "logo": "Dr. Quinn",
+    "logoImg": "img/logo.png",
+    "logoKind": "full",
+    "city": "Ocala",
+    "phone": "(352) 732-3425",
+    "email": "quinndentistry1@gmail.com",
+    "hours": "Mon–Thu 8AM–4PM · Fri 8AM–1PM",
+    "rating": 4.9,
+    "reviewCount": "XXX"
+  },
+  "nav": ["Home", "Doctors", "Services", "About us", "Reviews", "Book"],
+  "hero": {
+    "lines": ["Family", "dentistry", "in Ocala"],
+    "sub": "Now accepting new patients",
+    "cta": "Book appointment",
+    "image": "img/hero.jpg",
+    "pos": "50% 20%"
+  },
+  "services": [
+    { "title": "General dentistry", "desc": "Preventative care: exams, x-rays when needed, and cleanings by hygienists.", "color": "accent" },
+    { "title": "Esthetic dentistry", "desc": "Porcelain veneers and teeth whitening for a natural-looking smile.", "color": "white" },
+    { "title": "Restorative dentistry", "desc": "Implants, crowns, bridges, dentures and bonding to repair your smile.", "color": "lilac" },
+    { "title": "Integrative dentistry", "desc": "Care for TMJ and inflammation that looks past the teeth to your health.", "color": "green" }
+  ],
+  "about": {
+    "title": "Ocala care since 2008",
+    "stats": [
+      { "v": "2008", "l": "Practice established" },
+      { "v": "4.9", "l": "Google rating" },
+      { "v": "5", "l": "Days open a week" }
+    ],
+    "image": "img/about.jpg"
+  },
+  "selector": {
+    "title": "What would you like to improve?",
+    "lead": "Pick a treatment to see what is involved.",
+    "tabs": [
+      {
+        "label": "Dental implants",
+        "sub": "Replace missing teeth",
+        "vis": { "type": "arch", "active": "lower", "up": [], "low": [3, 10] },
+        "title": "Dental implants",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["Replace one tooth or several", "Can support loose dentures", "Placed with a local oral surgeon", "Look and feel like natural teeth"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Porcelain veneers",
+        "sub": "Reshape your smile",
+        "vis": { "type": "shade" },
+        "title": "Porcelain veneers",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["For chipped, worn or yellow teeth", "Digital scan and detailed photos", "Mock-up of results to review", "Highly stain resistant"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "Teeth whitening",
+        "sub": "Whiten at home",
+        "vis": { "type": "shade" },
+        "title": "At-home whitening",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["Custom-fitted bleaching trays", "Professional quality gel", "15–45 minutes a day, about 7 days"],
+        "cta": "Ask about this option"
+      },
+      {
+        "label": "TMJ therapy",
+        "sub": "Jaw joint and bite",
+        "vis": { "type": "tooth" },
+        "title": "TMJ treatment",
+        "pre": "",
+        "price": "",
+        "np": "Ask for today's special",
+        "bullets": ["For clicking or locking jaws", "Splints to correct poor bites", "Reduces load on jaw joints"],
+        "cta": "Ask about this option"
+      }
+    ]
+  },
+  "team": {
+    "title": "Meet our team",
+    "members": [
+      { "name": "Dr. Kayleen Quinn", "role": "Dentist & practice owner", "years": "Owner since 2008", "photo": "img/team-quinn.jpg", "pos": "50% 20%" },
+      { "name": "Dr. Laura Kaiser", "role": "Dentist", "years": "20+ years in private practice", "photo": "img/team-kaiser.jpg", "pos": "50% 20%" },
+      { "name": "Debbie", "role": "Dental hygienist", "years": "Over 20 years of experience", "photo": "img/team-debbie.jpg", "pos": "50% 20%" },
+      { "name": "Ambeur", "role": "Certified dental assistant", "years": "Over 15 years of experience", "photo": "img/team-ambeur.jpg", "pos": "50% 20%" },
+      { "name": "Melissa", "role": "Dental hygienist", "years": "Over a decade in dentistry", "photo": "img/team-melissa.jpg", "pos": "50% 20%" }
+    ]
+  },
+  "reviews": [
+    { "name": "Michelle Daly", "rating": 5, "src": "Patient review", "quote": "Dr. Quinn and her staff are *absolutely amazing*, so nice and very accommodating." },
+    { "name": "Tina Canton-Bagaipo", "rating": 5, "src": "Patient review", "quote": "They make otherwise dreaded dental appointments *fun, easy and relaxing*." },
+    { "name": "Jessica Holland", "rating": 5, "src": "Patient review", "quote": "Absolutely the *best dentists* and staff ever!" }
+  ],
+  "locations": [
+    {
+      "city": "Ocala",
+      "addr": "430 SE 17th St, Ocala, FL 34471",
+      "hours": "Mon–Thu 8AM–4PM · Fri 8AM–1PM",
+      "image": "img/location.jpg",
+      "pos": "45% 50%",
+      "mapImage": "img/map.jpg",
+      "mapPos": "50% 50%",
+      "mapUrl": "https://www.google.com/maps/place/Dr.+Quinn+Family+Dentistry/@29.1713842,-82.1323728,17z/data=!3m1!4b1!4m6!3m5!1s0x88e7d4a690e533c5:0xcb74639001e860f7!8m2!3d29.1713842!4d-82.1323728!16s%2Fg%2F1tdym0px"
+    }
+  ],
+  "footer": {
+    "heading": "Book appointment today",
+    "button": "Get appointment now",
+    "social": ["Facebook"],
+    "consult": [],
+    "terms": false
+  }
+}
